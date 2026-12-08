@@ -1,0 +1,92 @@
+{
+  "id": "2026-10-23-zhconvert-npm",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-10-23",
+  "updated": "2026-10-23",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "ZhConvert joins the shelf; libraries go public on npm",
+    "zh": "ZhConvert 上架；函式庫上 npm 公開"
+  },
+  "lead": {
+    "en": "On October 23, 2026, Dawn Studio announced: ZhConvert joins the shelf; libraries go public on npm.",
+    "zh": "Dawn Studio 於 2026 年 10 月 23 日宣布：ZhConvert 上架；函式庫上 npm 公開。"
+  },
+  "image": "https://dawnstudio.app/appshots/zhconvert.webp",
+  "infobox": {
+    "product": {
+      "en": "ZhConvert",
+      "zh": "ZhConvert"
+    },
+    "category": {
+      "en": "Apps",
+      "zh": "應用程式"
+    },
+    "announced": {
+      "en": "October 23, 2026",
+      "zh": "2026 年 10 月 23 日"
+    },
+    "link": {
+      "en": "https://zhconvert.dawnstudio.app",
+      "zh": "https://zhconvert.dawnstudio.app"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "ZhConvert — Simplified ↔ Traditional conversion for text, Markdown, subtitles and JSON — joins the app shelf, and the small libraries extracted from our apps (@dawn-studio/auth, zh-convert, pronounce, ai-cache, drag-scroll, theme) are published on npm for anyone to use.",
+        "zh": "ZhConvert（簡繁轉換：文字、Markdown、字幕、JSON）正式上架；由各 app 抽出嚟嘅細函式庫（@dawn-studio/auth、zh-convert、pronounce、ai-cache、drag-scroll、theme）亦上咗 npm，任何人可用。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (zhconvert.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（zhconvert.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://zhconvert.dawnstudio.app",
+        "publisher": "zhconvert.dawnstudio.app",
+        "title": {
+          "en": "Open ZhConvert",
+          "zh": "開 ZhConvert"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "zhconvert-npm",
+    "hash": "2eae05f8d5953ea1",
+    "fields": {
+      "d": "2026-10-23",
+      "cat": "apps",
+      "tag": "ZhConvert",
+      "slug": "zhconvert-npm",
+      "tEn": "ZhConvert joins the shelf; libraries go public on npm",
+      "tZh": "ZhConvert 上架；函式庫上 npm 公開",
+      "xEn": "ZhConvert — Simplified ↔ Traditional conversion for text, Markdown, subtitles and JSON — joins the app shelf, and the small libraries extracted from our apps (@dawn-studio/auth, zh-convert, pronounce, ai-cache, drag-scroll, theme) are published on npm for anyone to use.",
+      "xZh": "ZhConvert（簡繁轉換：文字、Markdown、字幕、JSON）正式上架；由各 app 抽出嚟嘅細函式庫（@dawn-studio/auth、zh-convert、pronounce、ai-cache、drag-scroll、theme）亦上咗 npm，任何人可用。",
+      "img": "https://dawnstudio.app/appshots/zhconvert.webp",
+      "url": "https://zhconvert.dawnstudio.app"
+    }
+  }
+}

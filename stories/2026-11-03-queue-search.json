@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-03-queue-search",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-03",
+  "updated": "2026-11-03",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Smarter queue, bilingual search, original artists first",
+    "zh": "更醒目嘅隊列、雙語搜尋、原唱優先"
+  },
+  "lead": {
+    "en": "On November 3, 2026, Dawn Studio announced: Smarter queue, bilingual search, original artists first.",
+    "zh": "Dawn Studio 於 2026 年 11 月 3 日宣布：更醒目嘅隊列、雙語搜尋、原唱優先。"
+  },
+  "image": "https://openmusic.dawnstudio.app/og.jpg",
+  "infobox": {
+    "product": {
+      "en": "OpenMusic",
+      "zh": "OpenMusic"
+    },
+    "category": {
+      "en": "Apps",
+      "zh": "應用程式"
+    },
+    "announced": {
+      "en": "November 3, 2026",
+      "zh": "2026 年 11 月 3 日"
+    },
+    "link": {
+      "en": "https://openmusic.dawnstudio.app",
+      "zh": "https://openmusic.dawnstudio.app"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "Tapping a song now keeps your queue by default (or rebuilds the Up Next tail, your choice in Settings). Bilingual titles are searched by their Chinese part, so songs resolve far more often, and automatic playback always prefers the original song by the original artist — never a cover in disguise.",
+        "zh": "撳一首歌而家預設保留你嘅隊列（或者喺設定揀重建 Up Next 尾段）。雙語歌名按中文部分搜尋，搵中率大升；自動播放永遠優先原唱原作 — 唔會俾翻唱扮原唱呃到。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (openmusic.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（openmusic.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://openmusic.dawnstudio.app",
+        "publisher": "openmusic.dawnstudio.app",
+        "title": {
+          "en": "Open OpenMusic",
+          "zh": "開 OpenMusic"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "queue-search",
+    "hash": "efb5499efe5f2ed2",
+    "fields": {
+      "d": "2026-11-03",
+      "cat": "apps",
+      "tag": "OpenMusic",
+      "slug": "queue-search",
+      "tEn": "Smarter queue, bilingual search, original artists first",
+      "tZh": "更醒目嘅隊列、雙語搜尋、原唱優先",
+      "xEn": "Tapping a song now keeps your queue by default (or rebuilds the Up Next tail, your choice in Settings). Bilingual titles are searched by their Chinese part, so songs resolve far more often, and automatic playback always prefers the original song by the original artist — never a cover in disguise.",
+      "xZh": "撳一首歌而家預設保留你嘅隊列（或者喺設定揀重建 Up Next 尾段）。雙語歌名按中文部分搜尋，搵中率大升；自動播放永遠優先原唱原作 — 唔會俾翻唱扮原唱呃到。",
+      "img": "https://openmusic.dawnstudio.app/og.jpg",
+      "url": "https://openmusic.dawnstudio.app"
+    }
+  }
+}

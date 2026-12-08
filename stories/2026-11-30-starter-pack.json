@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-starter-pack",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "The $0.99 starter pack becomes fleet law",
+    "zh": "$0.99 新手禮包成為全艦標準"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: The $0.99 starter pack becomes fleet law.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：$0.99 新手禮包成為全艦標準。"
+  },
+  "image": "https://pactbound.dawnstudio.app/logo.png",
+  "infobox": {
+    "product": {
+      "en": "Pactbound 千契",
+      "zh": "Pactbound 千契"
+    },
+    "category": {
+      "en": "Games",
+      "zh": "遊戲"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://pactbound.dawnstudio.app/",
+      "zh": "https://pactbound.dawnstudio.app/"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "Every Dawn game now gets a one-time starter pack: contents printed in full, worth five to ten times its price by the game's own printed prices, zero randomness, no power for sale. Pactbound's is live today — 300 pact-coins, 100 jade shards and one named spirit beast.",
+        "zh": "每隻 Dawn 遊戲都會有一個一次性新手禮包：內容全印明、按遊戲自己印出嘅價格值售價五至十倍、零隨機、唔賣戰力。千契嗰個今日上線 — 契金 300、玉屑 100，加一隻指定靈契「化貓連爪」。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (pactbound.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（pactbound.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://pactbound.dawnstudio.app/",
+        "publisher": "pactbound.dawnstudio.app",
+        "title": {
+          "en": "Open Pactbound",
+          "zh": "開千契"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "starter-pack",
+    "hash": "8bd8bf59c344f57c",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "games",
+      "tag": "Pactbound 千契",
+      "slug": "starter-pack",
+      "tEn": "The $0.99 starter pack becomes fleet law",
+      "tZh": "$0.99 新手禮包成為全艦標準",
+      "xEn": "Every Dawn game now gets a one-time starter pack: contents printed in full, worth five to ten times its price by the game's own printed prices, zero randomness, no power for sale. Pactbound's is live today — 300 pact-coins, 100 jade shards and one named spirit beast.",
+      "xZh": "每隻 Dawn 遊戲都會有一個一次性新手禮包：內容全印明、按遊戲自己印出嘅價格值售價五至十倍、零隨機、唔賣戰力。千契嗰個今日上線 — 契金 300、玉屑 100，加一隻指定靈契「化貓連爪」。",
+      "img": "https://pactbound.dawnstudio.app/logo.png",
+      "url": "https://pactbound.dawnstudio.app/"
+    }
+  }
+}

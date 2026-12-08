@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-16-changelog-examples",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-16",
+  "updated": "2026-11-16",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Changelog and Examples pages",
+    "zh": "Changelog 同 Examples 頁面"
+  },
+  "lead": {
+    "en": "On November 16, 2026, Dawn Studio announced: Changelog and Examples pages.",
+    "zh": "Dawn Studio 於 2026 年 11 月 16 日宣布：Changelog 同 Examples 頁面。"
+  },
+  "image": "https://dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Dawn Studio",
+      "zh": "Dawn Studio"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "November 16, 2026",
+      "zh": "2026 年 11 月 16 日"
+    },
+    "link": {
+      "en": "https://dawnstudio.app/examples",
+      "zh": "https://dawnstudio.app/examples"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "This site gains the two pages it was missing: a public changelog, so what shipped is visible instead of buried, and an Examples page that shows each app doing a real job, step by step. The changelog is also available as Markdown and an RSS feed.",
+        "zh": "本站補返欠缺嘅兩頁：公開 changelog，令出咗嘅嘢睇得見，唔使掘；Examples 頁逐步示範每隻 app 做一件真工作。Changelog 另有 Markdown 版同 RSS feed。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/examples",
+        "publisher": "dawnstudio.app",
+        "title": {
+          "en": "See Examples",
+          "zh": "睇 Examples"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "changelog-examples",
+    "hash": "d2cbdb3374ab111b",
+    "fields": {
+      "d": "2026-11-16",
+      "cat": "infra",
+      "tag": "Dawn Studio",
+      "slug": "changelog-examples",
+      "tEn": "Changelog and Examples pages",
+      "tZh": "Changelog 同 Examples 頁面",
+      "xEn": "This site gains the two pages it was missing: a public changelog, so what shipped is visible instead of buried, and an Examples page that shows each app doing a real job, step by step. The changelog is also available as Markdown and an RSS feed.",
+      "xZh": "本站補返欠缺嘅兩頁：公開 changelog，令出咗嘅嘢睇得見，唔使掘；Examples 頁逐步示範每隻 app 做一件真工作。Changelog 另有 Markdown 版同 RSS feed。",
+      "img": "https://dawnstudio.app/og.png",
+      "url": "https://dawnstudio.app/examples"
+    }
+  }
+}

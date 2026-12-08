@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-analytics-pilots",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Player data, done honestly",
+    "zh": "玩家數據基建：匿名、可關閉"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: Player data, done honestly.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：玩家數據基建：匿名、可關閉。"
+  },
+  "image": "https://pactbound.dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Fleet 全艦",
+      "zh": "Fleet 全艦"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://pactbound.dawnstudio.app/",
+      "zh": "https://pactbound.dawnstudio.app/"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "One shared event standard and one analytics pipeline for every game and app: anonymous IDs only, no personal data, no session recording, and an opt-out switch in every settings page. Night Hunt and Pactbound are live as the first pilots, with the receiving endpoints verified.",
+        "zh": "全艦共用一套事件標準、一條數據管線：只有匿名 ID、零個人資料、唔錄影，每隻遊戲設定頁都有 opt-out 開關。夜獵同千契做首批試點已上線，接收端點驗證收得到。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (pactbound.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（pactbound.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://pactbound.dawnstudio.app/",
+        "publisher": "pactbound.dawnstudio.app",
+        "title": {
+          "en": "Open Pactbound",
+          "zh": "開千契"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "analytics-pilots",
+    "hash": "6cd444c924aa3564",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "infra",
+      "tag": "Fleet 全艦",
+      "slug": "analytics-pilots",
+      "tEn": "Player data, done honestly",
+      "tZh": "玩家數據基建：匿名、可關閉",
+      "xEn": "One shared event standard and one analytics pipeline for every game and app: anonymous IDs only, no personal data, no session recording, and an opt-out switch in every settings page. Night Hunt and Pactbound are live as the first pilots, with the receiving endpoints verified.",
+      "xZh": "全艦共用一套事件標準、一條數據管線：只有匿名 ID、零個人資料、唔錄影，每隻遊戲設定頁都有 opt-out 開關。夜獵同千契做首批試點已上線，接收端點驗證收得到。",
+      "img": "https://pactbound.dawnstudio.app/og.png",
+      "url": "https://pactbound.dawnstudio.app/"
+    }
+  }
+}

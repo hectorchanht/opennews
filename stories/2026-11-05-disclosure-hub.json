@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-05-disclosure-hub",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-05",
+  "updated": "2026-11-05",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Disclosure hub and a homepage that follows the latest release",
+    "zh": "Disclosure 中心上線，主頁跟住最新解密走"
+  },
+  "lead": {
+    "en": "On November 5, 2026, Dawn Studio announced: Disclosure hub and a homepage that follows the latest release.",
+    "zh": "Dawn Studio 於 2026 年 11 月 5 日宣布：Disclosure 中心上線，主頁跟住最新解密走。"
+  },
+  "image": "https://realufo.org/og.png",
+  "infobox": {
+    "product": {
+      "en": "RealUFO",
+      "zh": "RealUFO"
+    },
+    "category": {
+      "en": "Apps",
+      "zh": "應用程式"
+    },
+    "announced": {
+      "en": "November 5, 2026",
+      "zh": "2026 年 11 月 5 日"
+    },
+    "link": {
+      "en": "https://realufo.org",
+      "zh": "https://realufo.org"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "A new /disclosure hub gathers the key milestones of the official UFO release programme with an FAQ, and the homepage now surfaces the latest release dynamically as new files land in the archive.",
+        "zh": "新嘅 /disclosure 中心集合官方 UFO 解密計劃嘅關鍵里程碑同 FAQ；主頁會隨住新檔案入庫，自動將最新一批解密推上首頁。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (realufo.org) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（realufo.org）。"
+      },
+      "source": {
+        "url": "https://realufo.org",
+        "publisher": "realufo.org",
+        "title": {
+          "en": "Open RealUFO",
+          "zh": "開 RealUFO"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "disclosure-hub",
+    "hash": "b1cdd5ce310d1556",
+    "fields": {
+      "d": "2026-11-05",
+      "cat": "apps",
+      "tag": "RealUFO",
+      "slug": "disclosure-hub",
+      "tEn": "Disclosure hub and a homepage that follows the latest release",
+      "tZh": "Disclosure 中心上線，主頁跟住最新解密走",
+      "xEn": "A new /disclosure hub gathers the key milestones of the official UFO release programme with an FAQ, and the homepage now surfaces the latest release dynamically as new files land in the archive.",
+      "xZh": "新嘅 /disclosure 中心集合官方 UFO 解密計劃嘅關鍵里程碑同 FAQ；主頁會隨住新檔案入庫，自動將最新一批解密推上首頁。",
+      "img": "https://realufo.org/og.png",
+      "url": "https://realufo.org"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "2026-10-24-supporters-wall",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-10-24",
+  "updated": "2026-10-24",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Public Supporters wall",
+    "zh": "公開 Supporters 牆"
+  },
+  "lead": {
+    "en": "On October 24, 2026, Dawn Studio announced: Public Supporters wall.",
+    "zh": "Dawn Studio 於 2026 年 10 月 24 日宣布：公開 Supporters 牆。"
+  },
+  "image": "https://dawnstudio.app/appshots/openmusic.webp",
+  "infobox": {
+    "product": {
+      "en": "OpenMusic",
+      "zh": "OpenMusic"
+    },
+    "category": {
+      "en": "Apps",
+      "zh": "應用程式"
+    },
+    "announced": {
+      "en": "October 24, 2026",
+      "zh": "2026 年 10 月 24 日"
+    },
+    "link": {
+      "en": "https://openmusic.dawnstudio.app/supporters",
+      "zh": "https://openmusic.dawnstudio.app/supporters"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "Supporters who tip OpenMusic can now appear on a public Supporters wall — or stay hidden; the choice is theirs at verify time. Per-song downloads stay free for everyone.",
+        "zh": "打賞 OpenMusic 嘅支持者而家可以上公開 Supporters 牆 — 或者隱藏，驗證嗰陣自己揀。每首歌逐首下載繼續人人免費。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (openmusic.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（openmusic.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://openmusic.dawnstudio.app/supporters",
+        "publisher": "openmusic.dawnstudio.app",
+        "title": {
+          "en": "See the Supporters wall",
+          "zh": "睇 Supporters 牆"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "supporters-wall",
+    "hash": "1a5c435ed47bed7a",
+    "fields": {
+      "d": "2026-10-24",
+      "cat": "apps",
+      "tag": "OpenMusic",
+      "slug": "supporters-wall",
+      "tEn": "Public Supporters wall",
+      "tZh": "公開 Supporters 牆",
+      "xEn": "Supporters who tip OpenMusic can now appear on a public Supporters wall — or stay hidden; the choice is theirs at verify time. Per-song downloads stay free for everyone.",
+      "xZh": "打賞 OpenMusic 嘅支持者而家可以上公開 Supporters 牆 — 或者隱藏，驗證嗰陣自己揀。每首歌逐首下載繼續人人免費。",
+      "img": "https://dawnstudio.app/appshots/openmusic.webp",
+      "url": "https://openmusic.dawnstudio.app/supporters"
+    }
+  }
+}

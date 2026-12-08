@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-nighthunt-waves",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Night Hunt: five content waves in a day",
+    "zh": "夜獵：一日連出五波內容"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: Night Hunt: five content waves in a day.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：夜獵：一日連出五波內容。"
+  },
+  "image": "https://nighthunt.dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Night Hunt 夜獵",
+      "zh": "Night Hunt 夜獵"
+    },
+    "category": {
+      "en": "Games",
+      "zh": "遊戲"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://nighthunt.dawnstudio.app/play/",
+      "zh": "https://nighthunt.dawnstudio.app/play/"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "The arena now grows on an hourly content train. In one day it gained the Fullness wave, a camera rework, the Takamagahara Rift (Myth Wave A), beast-tide layers and time-condensing — and Wave 4, Soul Resonance, with tiered parries and a resonance gauge shared with your beast. Every wave passes a seeded test gate before it lands.",
+        "zh": "競技場而家有每小時一波嘅內容列車。一日之內連出五波：Fullness、鏡頭改革、高天原裂境（神話 Wave A）、獸潮層同凝時 — 最新一波係 Wave 4 靈魂共鳴（同夥伴共享嘅共鳴值＋分階見切）。每一波都要過種子測試閘先上線。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (nighthunt.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（nighthunt.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://nighthunt.dawnstudio.app/play/",
+        "publisher": "nighthunt.dawnstudio.app",
+        "title": {
+          "en": "Play Night Hunt",
+          "zh": "即刻玩夜獵"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "nighthunt-waves",
+    "hash": "61b218acc9096d09",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "games",
+      "tag": "Night Hunt 夜獵",
+      "slug": "nighthunt-waves",
+      "tEn": "Night Hunt: five content waves in a day",
+      "tZh": "夜獵：一日連出五波內容",
+      "xEn": "The arena now grows on an hourly content train. In one day it gained the Fullness wave, a camera rework, the Takamagahara Rift (Myth Wave A), beast-tide layers and time-condensing — and Wave 4, Soul Resonance, with tiered parries and a resonance gauge shared with your beast. Every wave passes a seeded test gate before it lands.",
+      "xZh": "競技場而家有每小時一波嘅內容列車。一日之內連出五波：Fullness、鏡頭改革、高天原裂境（神話 Wave A）、獸潮層同凝時 — 最新一波係 Wave 4 靈魂共鳴（同夥伴共享嘅共鳴值＋分階見切）。每一波都要過種子測試閘先上線。",
+      "img": "https://nighthunt.dawnstudio.app/og.png",
+      "url": "https://nighthunt.dawnstudio.app/play/"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "2026-10-23-academy-faq",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-10-23",
+  "updated": "2026-10-23",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Academy lessons and FAQ, in three scripts",
+    "zh": "學院課程同 FAQ，三種文字齊"
+  },
+  "lead": {
+    "en": "On October 23, 2026, Dawn Studio announced: Academy lessons and FAQ, in three scripts.",
+    "zh": "Dawn Studio 於 2026 年 10 月 23 日宣布：學院課程同 FAQ，三種文字齊。"
+  },
+  "image": "https://numerology.dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Numerology",
+      "zh": "Numerology"
+    },
+    "category": {
+      "en": "Apps",
+      "zh": "應用程式"
+    },
+    "announced": {
+      "en": "October 23, 2026",
+      "zh": "2026 年 10 月 23 日"
+    },
+    "link": {
+      "en": "https://numerology.dawnstudio.app",
+      "zh": "https://numerology.dawnstudio.app"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "The numerology site now carries its academy lessons and a plain-language FAQ in Traditional Chinese, Simplified Chinese and English, with tap-to-read classical references behind the key terms.",
+        "zh": "命理站而家有齊學院課程同人話 FAQ：繁體、簡體、英文三種文字，關鍵術語後面仲有得撳開嚟睇嘅古典出處。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (numerology.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（numerology.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://numerology.dawnstudio.app",
+        "publisher": "numerology.dawnstudio.app",
+        "title": {
+          "en": "Open Numerology",
+          "zh": "開 Numerology"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "academy-faq",
+    "hash": "957a04721838eaff",
+    "fields": {
+      "d": "2026-10-23",
+      "cat": "apps",
+      "tag": "Numerology",
+      "slug": "academy-faq",
+      "tEn": "Academy lessons and FAQ, in three scripts",
+      "tZh": "學院課程同 FAQ，三種文字齊",
+      "xEn": "The numerology site now carries its academy lessons and a plain-language FAQ in Traditional Chinese, Simplified Chinese and English, with tap-to-read classical references behind the key terms.",
+      "xZh": "命理站而家有齊學院課程同人話 FAQ：繁體、簡體、英文三種文字，關鍵術語後面仲有得撳開嚟睇嘅古典出處。",
+      "img": "https://numerology.dawnstudio.app/og.png",
+      "url": "https://numerology.dawnstudio.app"
+    }
+  }
+}

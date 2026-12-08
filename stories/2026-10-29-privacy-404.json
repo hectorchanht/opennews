@@ -1,0 +1,92 @@
+{
+  "id": "2026-10-29-privacy-404",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-10-29",
+  "updated": "2026-10-29",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Privacy page and a real 404",
+    "zh": "私隱頁同真 404"
+  },
+  "lead": {
+    "en": "On October 29, 2026, Dawn Studio announced: Privacy page and a real 404.",
+    "zh": "Dawn Studio 於 2026 年 10 月 29 日宣布：私隱頁同真 404。"
+  },
+  "image": "https://dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Dawn Studio",
+      "zh": "Dawn Studio"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "October 29, 2026",
+      "zh": "2026 年 10 月 29 日"
+    },
+    "link": {
+      "en": "https://dawnstudio.app/privacy",
+      "zh": "https://dawnstudio.app/privacy"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "dawnstudio.app now has a plain-language privacy page — no accounts, no cookies, cookieless analytics only — and unknown addresses return a proper 404 instead of the homepage.",
+        "zh": "dawnstudio.app 有咗人話版私隱頁 — 冇帳戶、冇 cookie、只用無 cookie 嘅分析；唔存在嘅地址會正正經經回 404，唔再扮主頁。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/privacy",
+        "publisher": "dawnstudio.app",
+        "title": {
+          "en": "Read the privacy page",
+          "zh": "睇私隱頁"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "privacy-404",
+    "hash": "2c7864dd6ce7a6a7",
+    "fields": {
+      "d": "2026-10-29",
+      "cat": "infra",
+      "tag": "Dawn Studio",
+      "slug": "privacy-404",
+      "tEn": "Privacy page and a real 404",
+      "tZh": "私隱頁同真 404",
+      "xEn": "dawnstudio.app now has a plain-language privacy page — no accounts, no cookies, cookieless analytics only — and unknown addresses return a proper 404 instead of the homepage.",
+      "xZh": "dawnstudio.app 有咗人話版私隱頁 — 冇帳戶、冇 cookie、只用無 cookie 嘅分析；唔存在嘅地址會正正經經回 404，唔再扮主頁。",
+      "img": "https://dawnstudio.app/og.png",
+      "url": "https://dawnstudio.app/privacy"
+    }
+  }
+}

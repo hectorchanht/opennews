@@ -1,0 +1,92 @@
+{
+  "id": "2026-10-20-clipbin-mail",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-10-20",
+  "updated": "2026-10-20",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "ClipBin sends its own mail now",
+    "zh": "ClipBin 用自己域名寄信"
+  },
+  "lead": {
+    "en": "On October 20, 2026, Dawn Studio announced: ClipBin sends its own mail now.",
+    "zh": "Dawn Studio 於 2026 年 10 月 20 日宣布：ClipBin 用自己域名寄信。"
+  },
+  "image": "https://clipbin.dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "ClipBin",
+      "zh": "ClipBin"
+    },
+    "category": {
+      "en": "Apps",
+      "zh": "應用程式"
+    },
+    "announced": {
+      "en": "October 20, 2026",
+      "zh": "2026 年 10 月 20 日"
+    },
+    "link": {
+      "en": "https://clipbin.dawnstudio.app",
+      "zh": "https://clipbin.dawnstudio.app"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "ClipBin's sign-in mail now comes from ClipBin's own domain, the same rule every Dawn Studio app follows: each app speaks with its own voice.",
+        "zh": "ClipBin 嘅登入郵件而家由 ClipBin 自己嘅域名寄出 — 呢個係每隻 Dawn Studio app 都跟嘅規矩：每隻 app 用自己把聲講嘢。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (clipbin.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（clipbin.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://clipbin.dawnstudio.app",
+        "publisher": "clipbin.dawnstudio.app",
+        "title": {
+          "en": "Open ClipBin",
+          "zh": "開 ClipBin"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "clipbin-mail",
+    "hash": "df2d8fa1a14a4786",
+    "fields": {
+      "d": "2026-10-20",
+      "cat": "apps",
+      "tag": "ClipBin",
+      "slug": "clipbin-mail",
+      "tEn": "ClipBin sends its own mail now",
+      "tZh": "ClipBin 用自己域名寄信",
+      "xEn": "ClipBin's sign-in mail now comes from ClipBin's own domain, the same rule every Dawn Studio app follows: each app speaks with its own voice.",
+      "xZh": "ClipBin 嘅登入郵件而家由 ClipBin 自己嘅域名寄出 — 呢個係每隻 Dawn Studio app 都跟嘅規矩：每隻 app 用自己把聲講嘢。",
+      "img": "https://clipbin.dawnstudio.app/og.png",
+      "url": "https://clipbin.dawnstudio.app"
+    }
+  }
+}

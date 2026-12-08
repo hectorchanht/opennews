@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-auto-deploy",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Push a commit — the site is live",
+    "zh": "推一個 commit，網站即刻上線"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: Push a commit — the site is live.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：推一個 commit，網站即刻上線。"
+  },
+  "image": "https://dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Fleet 全艦",
+      "zh": "Fleet 全艦"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://github.com/hectorchanht/dawn-studio",
+      "zh": "https://github.com/hectorchanht/dawn-studio"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "48 of Dawn's 76 sites are now git-connected: code pushed is code deployed, automatically, with the live bytes verified identical before and after each conversion. The hand-upload ritual is retired — what you see in the repo is what the world sees.",
+        "zh": "76 個站入面 48 個已接通 Git：推上去嘅 code 就係上咗線嘅 code，全自動，每次轉換前後都逐 byte 驗證一致。人手 upload 嗰套正式退役 — repo 入面係乜，世界見到就係乜。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (github.com) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（github.com）。"
+      },
+      "source": {
+        "url": "https://github.com/hectorchanht/dawn-studio",
+        "publisher": "github.com",
+        "title": {
+          "en": "See the repo",
+          "zh": "睇 GitHub repo"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "auto-deploy",
+    "hash": "e6012d476b0eb2dd",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "infra",
+      "tag": "Fleet 全艦",
+      "slug": "auto-deploy",
+      "tEn": "Push a commit — the site is live",
+      "tZh": "推一個 commit，網站即刻上線",
+      "xEn": "48 of Dawn's 76 sites are now git-connected: code pushed is code deployed, automatically, with the live bytes verified identical before and after each conversion. The hand-upload ritual is retired — what you see in the repo is what the world sees.",
+      "xZh": "76 個站入面 48 個已接通 Git：推上去嘅 code 就係上咗線嘅 code，全自動，每次轉換前後都逐 byte 驗證一致。人手 upload 嗰套正式退役 — repo 入面係乜，世界見到就係乜。",
+      "img": "https://dawnstudio.app/og.png",
+      "url": "https://github.com/hectorchanht/dawn-studio"
+    }
+  }
+}

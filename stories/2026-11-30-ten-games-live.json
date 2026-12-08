@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-ten-games-live",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Ten JadeFall games go live in one day",
+    "zh": "玉降十隻遊戲同日上線"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: Ten JadeFall games go live in one day.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：玉降十隻遊戲同日上線。"
+  },
+  "image": "https://starbreaker.dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "JadeFall 玉降",
+      "zh": "JadeFall 玉降"
+    },
+    "category": {
+      "en": "Games",
+      "zh": "遊戲"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://dawnstudio.app/games",
+      "zh": "https://dawnstudio.app/games"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "STARBREAKER, Night Watcher, Pactbound, Beastbrawl, Sun Chaser, Fire and Hope, Emberhaven, Gods' Gambit, Night Detective and Goldenseam — ten games, each on its own site, in four languages, playable the moment the page opens. With Night Hunt and Orbfall, the JadeFall world now has twelve doors.",
+        "zh": "破軍、守夜、千契、獸鬥、逐日、薪火、營火、天弈、夜案、金縷玉甲 — 十隻遊戲，各自有自己個站、四種語言、開頁即玩。連埋夜獵同連珠，玉降世界而家有十二道門。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/games",
+        "publisher": "dawnstudio.app",
+        "title": {
+          "en": "Browse all twelve games",
+          "zh": "睇晒十二隻遊戲"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "ten-games-live",
+    "hash": "7b9586f2ebcd810f",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "games",
+      "tag": "JadeFall 玉降",
+      "slug": "ten-games-live",
+      "tEn": "Ten JadeFall games go live in one day",
+      "tZh": "玉降十隻遊戲同日上線",
+      "xEn": "STARBREAKER, Night Watcher, Pactbound, Beastbrawl, Sun Chaser, Fire and Hope, Emberhaven, Gods' Gambit, Night Detective and Goldenseam — ten games, each on its own site, in four languages, playable the moment the page opens. With Night Hunt and Orbfall, the JadeFall world now has twelve doors.",
+      "xZh": "破軍、守夜、千契、獸鬥、逐日、薪火、營火、天弈、夜案、金縷玉甲 — 十隻遊戲，各自有自己個站、四種語言、開頁即玩。連埋夜獵同連珠，玉降世界而家有十二道門。",
+      "img": "https://starbreaker.dawnstudio.app/og.png",
+      "url": "https://dawnstudio.app/games"
+    }
+  }
+}

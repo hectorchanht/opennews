@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-29-nighthunt-born",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Night Hunt is born",
+    "zh": "夜獵誕生"
+  },
+  "lead": {
+    "en": "On November 29, 2026, Dawn Studio announced: Night Hunt is born.",
+    "zh": "Dawn Studio 於 2026 年 11 月 29 日宣布：夜獵誕生。"
+  },
+  "image": "https://nighthunt.dawnstudio.app/logo.png",
+  "infobox": {
+    "product": {
+      "en": "Night Hunt 夜獵",
+      "zh": "Night Hunt 夜獵"
+    },
+    "category": {
+      "en": "Games",
+      "zh": "遊戲"
+    },
+    "announced": {
+      "en": "November 29, 2026",
+      "zh": "2026 年 11 月 29 日"
+    },
+    "link": {
+      "en": "https://nighthunt.dawnstudio.app/",
+      "zh": "https://nighthunt.dawnstudio.app/"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "A real-time arena in the JadeFall world, built from zero to a live, installable PWA in a single day: 55+ monsters from the shared monster-core library, nine professions, four languages, one screen — and a test harness that has to be green before any of it ships.",
+        "zh": "玉降世界嘅即時競技場，一日之內由零起好、上線、仲可以安裝做 PWA：55+ 隻怪嚟自共用怪物核心庫、九個職業、四種語言、一個畫面 — 而所有嘢出貨之前，測試閘要全綠先得。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (nighthunt.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（nighthunt.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://nighthunt.dawnstudio.app/",
+        "publisher": "nighthunt.dawnstudio.app",
+        "title": {
+          "en": "Open Night Hunt",
+          "zh": "開夜獵"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "nighthunt-born",
+    "hash": "e750047e332c2088",
+    "fields": {
+      "d": "2026-11-29",
+      "cat": "games",
+      "tag": "Night Hunt 夜獵",
+      "slug": "nighthunt-born",
+      "tEn": "Night Hunt is born",
+      "tZh": "夜獵誕生",
+      "xEn": "A real-time arena in the JadeFall world, built from zero to a live, installable PWA in a single day: 55+ monsters from the shared monster-core library, nine professions, four languages, one screen — and a test harness that has to be green before any of it ships.",
+      "xZh": "玉降世界嘅即時競技場，一日之內由零起好、上線、仲可以安裝做 PWA：55+ 隻怪嚟自共用怪物核心庫、九個職業、四種語言、一個畫面 — 而所有嘢出貨之前，測試閘要全綠先得。",
+      "img": "https://nighthunt.dawnstudio.app/logo.png",
+      "url": "https://nighthunt.dawnstudio.app/"
+    }
+  }
+}

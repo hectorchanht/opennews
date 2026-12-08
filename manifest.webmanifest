@@ -1,0 +1,16 @@
+{
+  "name": "OpenNews · Dawn Studio",
+  "short_name": "OpenNews",
+  "description": "News by the Wikipedia method: living articles, source labels, open corrections. Free forever.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "lang": "en",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

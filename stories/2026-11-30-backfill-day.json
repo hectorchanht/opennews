@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-backfill-day",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Backfill day: no grandfathering",
+    "zh": "補做日：舊產品冇祖父豁免"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: Backfill day: no grandfathering.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：補做日：舊產品冇祖父豁免。"
+  },
+  "image": "https://orbfall.dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Fleet 全艦",
+      "zh": "Fleet 全艦"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://orbfall.dawnstudio.app/",
+      "zh": "https://orbfall.dawnstudio.app/"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "Every existing product was re-checked, cell by cell, against every shared standard — about 120 registry cells re-marked with evidence. Orbfall got its missing analytics beacon, its full media card and its real logo wiring, live the same day. The remaining app-side gaps are now counted honestly instead of guessed.",
+        "zh": "所有現有產品逐格對住每條共用標準重查 — 登記簿約 120 格重新標狀態，全部要有證據。連珠即日補返欠缺嘅數據 beacon、完整 media card 同真 logo 接線並上線。App 嗰邊剩低嘅缺口而家係數出嚟，唔係估出嚟。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (orbfall.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（orbfall.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://orbfall.dawnstudio.app/",
+        "publisher": "orbfall.dawnstudio.app",
+        "title": {
+          "en": "Open Orbfall",
+          "zh": "開連珠"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "backfill-day",
+    "hash": "0323d34bced4fd33",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "infra",
+      "tag": "Fleet 全艦",
+      "slug": "backfill-day",
+      "tEn": "Backfill day: no grandfathering",
+      "tZh": "補做日：舊產品冇祖父豁免",
+      "xEn": "Every existing product was re-checked, cell by cell, against every shared standard — about 120 registry cells re-marked with evidence. Orbfall got its missing analytics beacon, its full media card and its real logo wiring, live the same day. The remaining app-side gaps are now counted honestly instead of guessed.",
+      "xZh": "所有現有產品逐格對住每條共用標準重查 — 登記簿約 120 格重新標狀態，全部要有證據。連珠即日補返欠缺嘅數據 beacon、完整 media card 同真 logo 接線並上線。App 嗰邊剩低嘅缺口而家係數出嚟，唔係估出嚟。",
+      "img": "https://orbfall.dawnstudio.app/og.png",
+      "url": "https://orbfall.dawnstudio.app/"
+    }
+  }
+}

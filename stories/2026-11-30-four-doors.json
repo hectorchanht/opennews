@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-four-doors",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "One shelf, four doors",
+    "zh": "網站改版：一架四道門"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: One shelf, four doors.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：網站改版：一架四道門。"
+  },
+  "image": "https://nightwatcher.dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Dawn Studio",
+      "zh": "Dawn Studio"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://dawnstudio.app/games",
+      "zh": "https://dawnstudio.app/games"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "dawnstudio.app is reorganised around what visitors actually look for: /games for the twelve games, /apps for pure software, /jadefall for the universe hub and /open for the Open Series — every page cross-linked, with a full sitemap in the footer.",
+        "zh": "dawnstudio.app 按訪客真正想搵嘅嘢重組：/games 放十二隻遊戲、/apps 放純軟件、/jadefall 做宇宙 hub、/open 放 Open 系列 — 每頁互相連結，頁尾有完整站內地圖。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/games",
+        "publisher": "dawnstudio.app",
+        "title": {
+          "en": "See the games shelf",
+          "zh": "睇遊戲架"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "four-doors",
+    "hash": "2e0db8827d599673",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "infra",
+      "tag": "Dawn Studio",
+      "slug": "four-doors",
+      "tEn": "One shelf, four doors",
+      "tZh": "網站改版：一架四道門",
+      "xEn": "dawnstudio.app is reorganised around what visitors actually look for: /games for the twelve games, /apps for pure software, /jadefall for the universe hub and /open for the Open Series — every page cross-linked, with a full sitemap in the footer.",
+      "xZh": "dawnstudio.app 按訪客真正想搵嘅嘢重組：/games 放十二隻遊戲、/apps 放純軟件、/jadefall 做宇宙 hub、/open 放 Open 系列 — 每頁互相連結，頁尾有完整站內地圖。",
+      "img": "https://nightwatcher.dawnstudio.app/og.png",
+      "url": "https://dawnstudio.app/games"
+    }
+  }
+}

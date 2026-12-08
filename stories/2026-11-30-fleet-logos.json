@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-fleet-logos",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Every game gets its final logo",
+    "zh": "十一隻遊戲 Logo 全部定款"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: Every game gets its final logo.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：十一隻遊戲 Logo 全部定款。"
+  },
+  "image": "https://goldenseam.dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Fleet 全艦",
+      "zh": "Fleet 全艦"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://goldenseam.dawnstudio.app/",
+      "zh": "https://goldenseam.dawnstudio.app/"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "Eleven marks, locked: one glyph each, jade, bronze and stone on black, still readable at 16 pixels. Goldenseam's shield was redrawn in a cartoon hand with a big faceted jade core at its heart. Every game site now carries the full set — master, favicons, PWA icons and the OG lockup.",
+        "zh": "十一個標誌全部定款：一隻一個 glyph、玉銅石黑底、縮到 16px 都認得出。金縷玉甲嗰面盾仲按卡通手感重畫，中央一粒大刻面玉核做主角。每個遊戲站而家都齊全套 — master、favicon、PWA icon 同 OG lockup。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (goldenseam.dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（goldenseam.dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://goldenseam.dawnstudio.app/",
+        "publisher": "goldenseam.dawnstudio.app",
+        "title": {
+          "en": "See it live on Goldenseam",
+          "zh": "去金縷玉甲睇真款"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "fleet-logos",
+    "hash": "f0b728bc1fa58e3e",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "infra",
+      "tag": "Fleet 全艦",
+      "slug": "fleet-logos",
+      "tEn": "Every game gets its final logo",
+      "tZh": "十一隻遊戲 Logo 全部定款",
+      "xEn": "Eleven marks, locked: one glyph each, jade, bronze and stone on black, still readable at 16 pixels. Goldenseam's shield was redrawn in a cartoon hand with a big faceted jade core at its heart. Every game site now carries the full set — master, favicons, PWA icons and the OG lockup.",
+      "xZh": "十一個標誌全部定款：一隻一個 glyph、玉銅石黑底、縮到 16px 都認得出。金縷玉甲嗰面盾仲按卡通手感重畫，中央一粒大刻面玉核做主角。每個遊戲站而家都齊全套 — master、favicon、PWA icon 同 OG lockup。",
+      "img": "https://goldenseam.dawnstudio.app/og.png",
+      "url": "https://goldenseam.dawnstudio.app/"
+    }
+  }
+}

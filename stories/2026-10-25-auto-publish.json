@@ -1,0 +1,92 @@
+{
+  "id": "2026-10-25-auto-publish",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-10-25",
+  "updated": "2026-10-25",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "New official releases publish themselves",
+    "zh": "新解密檔案自動出版"
+  },
+  "lead": {
+    "en": "On October 25, 2026, Dawn Studio announced: New official releases publish themselves.",
+    "zh": "Dawn Studio 於 2026 年 10 月 25 日宣布：新解密檔案自動出版。"
+  },
+  "image": "https://dawnstudio.app/appshots/realufo.webp",
+  "infobox": {
+    "product": {
+      "en": "RealUFO",
+      "zh": "RealUFO"
+    },
+    "category": {
+      "en": "Apps",
+      "zh": "應用程式"
+    },
+    "announced": {
+      "en": "October 25, 2026",
+      "zh": "2026 年 10 月 25 日"
+    },
+    "link": {
+      "en": "https://realufo.org",
+      "zh": "https://realufo.org"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "When a new batch of declassified files appears on the official source, it is archived and published on RealUFO automatically, and every figure on the site is computed live from the archive database.",
+        "zh": "官方來源一有新一批解密檔案，RealUFO 就自動入庫兼出版；站上面每個數字都係由檔案庫即時計出嚟。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (realufo.org) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（realufo.org）。"
+      },
+      "source": {
+        "url": "https://realufo.org",
+        "publisher": "realufo.org",
+        "title": {
+          "en": "Open RealUFO",
+          "zh": "開 RealUFO"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "auto-publish",
+    "hash": "000f9c99191f115c",
+    "fields": {
+      "d": "2026-10-25",
+      "cat": "apps",
+      "tag": "RealUFO",
+      "slug": "auto-publish",
+      "tEn": "New official releases publish themselves",
+      "tZh": "新解密檔案自動出版",
+      "xEn": "When a new batch of declassified files appears on the official source, it is archived and published on RealUFO automatically, and every figure on the site is computed live from the archive database.",
+      "xZh": "官方來源一有新一批解密檔案，RealUFO 就自動入庫兼出版；站上面每個數字都係由檔案庫即時計出嚟。",
+      "img": "https://dawnstudio.app/appshots/realufo.webp",
+      "url": "https://realufo.org"
+    }
+  }
+}

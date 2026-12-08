@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-30-progress-journal",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "This changelog is now a progress journal",
+    "zh": "更新日誌升級做《進步誌》"
+  },
+  "lead": {
+    "en": "On November 30, 2026, Dawn Studio announced: This changelog is now a progress journal.",
+    "zh": "Dawn Studio 於 2026 年 11 月 30 日宣布：更新日誌升級做《進步誌》。"
+  },
+  "image": "https://dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Dawn Studio",
+      "zh": "Dawn Studio"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "November 30, 2026",
+      "zh": "2026 年 11 月 30 日"
+    },
+    "link": {
+      "en": "https://dawnstudio.app/",
+      "zh": "https://dawnstudio.app/"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "Every shipped thing now gets a card: a plain-language title, a real picture of the product itself, and a door straight to it. From today, shipping and journaling are one action — if it is not in the journal, it did not ship.",
+        "zh": "每件出貨嘅嘢都有一張卡：人話標題、產品自己嘅真圖、一條直達連結。由今日起，出貨同入誌係同一個動作 — 冇入誌，當冇出貨。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (dawnstudio.app) has not been checked by OpenNews yet.",
+        "zh": "OpenNews 尚未查核產品頁（dawnstudio.app）。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/",
+        "publisher": "dawnstudio.app",
+        "title": {
+          "en": "Visit Dawn Studio",
+          "zh": "去主頁"
+        }
+      },
+      "label": "reported",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "progress-journal",
+    "hash": "9aab0c858f9f5b5b",
+    "fields": {
+      "d": "2026-11-30",
+      "cat": "infra",
+      "tag": "Dawn Studio",
+      "slug": "progress-journal",
+      "tEn": "This changelog is now a progress journal",
+      "tZh": "更新日誌升級做《進步誌》",
+      "xEn": "Every shipped thing now gets a card: a plain-language title, a real picture of the product itself, and a door straight to it. From today, shipping and journaling are one action — if it is not in the journal, it did not ship.",
+      "xZh": "每件出貨嘅嘢都有一張卡：人話標題、產品自己嘅真圖、一條直達連結。由今日起，出貨同入誌係同一個動作 — 冇入誌，當冇出貨。",
+      "img": "https://dawnstudio.app/og.png",
+      "url": "https://dawnstudio.app/"
+    }
+  }
+}
