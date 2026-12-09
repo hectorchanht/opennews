@@ -3,7 +3,7 @@
   "kind": "release",
   "status": "live",
   "published": "2026-10-20",
-  "updated": "2026-10-20",
+  "updated": "2026-12-09",
   "byline": "OpenNews · Dawn Studio",
   "title": {
     "en": "ClipBin sends its own mail now",
@@ -55,8 +55,8 @@
     },
     {
       "text": {
-        "en": "The product page (clipbin.dawnstudio.app) has not been checked by OpenNews yet.",
-        "zh": "OpenNews 尚未查核產品頁（clipbin.dawnstudio.app）。"
+        "en": "The product page (clipbin.dawnstudio.app) was reachable when OpenNews checked it.",
+        "zh": "OpenNews 查核時，產品頁（clipbin.dawnstudio.app）可以開啟。"
       },
       "source": {
         "url": "https://clipbin.dawnstudio.app",
@@ -66,7 +66,8 @@
           "zh": "開 ClipBin"
         }
       },
-      "label": "reported",
+      "label": "verified",
+      "checkedAt": "2026-12-09",
       "basis": "link-check"
     }
   ],

@@ -3,7 +3,7 @@
   "kind": "release",
   "status": "live",
   "published": "2026-11-05",
-  "updated": "2026-11-05",
+  "updated": "2026-12-09",
   "byline": "OpenNews · Dawn Studio",
   "title": {
     "en": "Disclosure hub and a homepage that follows the latest release",
@@ -55,8 +55,8 @@
     },
     {
       "text": {
-        "en": "The product page (realufo.org) has not been checked by OpenNews yet.",
-        "zh": "OpenNews 尚未查核產品頁（realufo.org）。"
+        "en": "The product page (realufo.org) was reachable when OpenNews checked it.",
+        "zh": "OpenNews 查核時，產品頁（realufo.org）可以開啟。"
       },
       "source": {
         "url": "https://realufo.org",
@@ -66,7 +66,8 @@
           "zh": "開 RealUFO"
         }
       },
-      "label": "reported",
+      "label": "verified",
+      "checkedAt": "2026-12-09",
       "basis": "link-check"
     }
   ],

@@ -3,7 +3,7 @@
   "kind": "release",
   "status": "live",
   "published": "2026-10-23",
-  "updated": "2026-10-23",
+  "updated": "2026-12-09",
   "byline": "OpenNews · Dawn Studio",
   "title": {
     "en": "Academy lessons and FAQ, in three scripts",
@@ -55,8 +55,8 @@
     },
     {
       "text": {
-        "en": "The product page (numerology.dawnstudio.app) has not been checked by OpenNews yet.",
-        "zh": "OpenNews 尚未查核產品頁（numerology.dawnstudio.app）。"
+        "en": "The product page (numerology.dawnstudio.app) was reachable when OpenNews checked it.",
+        "zh": "OpenNews 查核時，產品頁（numerology.dawnstudio.app）可以開啟。"
       },
       "source": {
         "url": "https://numerology.dawnstudio.app",
@@ -66,7 +66,8 @@
           "zh": "開 Numerology"
         }
       },
-      "label": "reported",
+      "label": "verified",
+      "checkedAt": "2026-12-09",
       "basis": "link-check"
     }
   ],

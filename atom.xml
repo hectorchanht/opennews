@@ -5,204 +5,204 @@
 <id>https://opennews.dawnstudio.app/atom.xml</id>
 <link rel="self" href="https://opennews.dawnstudio.app/atom.xml"/>
 <link rel="alternate" href="https://opennews.dawnstudio.app/"/>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <author><name>OpenNews · Dawn Studio</name></author>
 <entry>
 <id>urn:opennews:2026-11-30-analytics-pilots</id>
 <title>Player data, done honestly</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-analytics-pilots/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: Player data, done honestly.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Player data, done honestly.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;One shared event standard and one analytics pipeline for every game and app: anonymous IDs only, no personal data, no session recording, and an opt-out switch in every settings page. Night Hunt and Pactbound are live as the first pilots, with the receiving endpoints verified. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (pactbound.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://pactbound.dawnstudio.app/&quot;&gt;pactbound.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Player data, done honestly.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;One shared event standard and one analytics pipeline for every game and app: anonymous IDs only, no personal data, no session recording, and an opt-out switch in every settings page. Night Hunt and Pactbound are live as the first pilots, with the receiving endpoints verified. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (pactbound.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://pactbound.dawnstudio.app/&quot;&gt;pactbound.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-auto-deploy</id>
 <title>Push a commit — the site is live</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-auto-deploy/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: Push a commit — the site is live.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Push a commit — the site is live.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;48 of Dawn&amp;#39;s 76 sites are now git-connected: code pushed is code deployed, automatically, with the live bytes verified identical before and after each conversion. The hand-upload ritual is retired — what you see in the repo is what the world sees. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (github.com) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://github.com/hectorchanht/dawn-studio&quot;&gt;github.com&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Push a commit — the site is live.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;48 of Dawn&amp;#39;s 76 sites are now git-connected: code pushed is code deployed, automatically, with the live bytes verified identical before and after each conversion. The hand-upload ritual is retired — what you see in the repo is what the world sees. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (github.com) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://github.com/hectorchanht/dawn-studio&quot;&gt;github.com&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-backfill-day</id>
 <title>Backfill day: no grandfathering</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-backfill-day/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: Backfill day: no grandfathering.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Backfill day: no grandfathering.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Every existing product was re-checked, cell by cell, against every shared standard — about 120 registry cells re-marked with evidence. Orbfall got its missing analytics beacon, its full media card and its real logo wiring, live the same day. The remaining app-side gaps are now counted honestly instead of guessed. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (orbfall.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://orbfall.dawnstudio.app/&quot;&gt;orbfall.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Backfill day: no grandfathering.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Every existing product was re-checked, cell by cell, against every shared standard — about 120 registry cells re-marked with evidence. Orbfall got its missing analytics beacon, its full media card and its real logo wiring, live the same day. The remaining app-side gaps are now counted honestly instead of guessed. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (orbfall.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://orbfall.dawnstudio.app/&quot;&gt;orbfall.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-fleet-logos</id>
 <title>Every game gets its final logo</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-fleet-logos/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: Every game gets its final logo.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Every game gets its final logo.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Eleven marks, locked: one glyph each, jade, bronze and stone on black, still readable at 16 pixels. Goldenseam&amp;#39;s shield was redrawn in a cartoon hand with a big faceted jade core at its heart. Every game site now carries the full set — master, favicons, PWA icons and the OG lockup. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (goldenseam.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://goldenseam.dawnstudio.app/&quot;&gt;goldenseam.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Every game gets its final logo.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Eleven marks, locked: one glyph each, jade, bronze and stone on black, still readable at 16 pixels. Goldenseam&amp;#39;s shield was redrawn in a cartoon hand with a big faceted jade core at its heart. Every game site now carries the full set — master, favicons, PWA icons and the OG lockup. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (goldenseam.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://goldenseam.dawnstudio.app/&quot;&gt;goldenseam.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-four-doors</id>
 <title>One shelf, four doors</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-four-doors/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: One shelf, four doors.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: One shelf, four doors.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;dawnstudio.app is reorganised around what visitors actually look for: /games for the twelve games, /apps for pure software, /jadefall for the universe hub and /open for the Open Series — every page cross-linked, with a full sitemap in the footer. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://dawnstudio.app/games&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: One shelf, four doors.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;dawnstudio.app is reorganised around what visitors actually look for: /games for the twelve games, /apps for pure software, /jadefall for the universe hub and /open for the Open Series — every page cross-linked, with a full sitemap in the footer. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/games&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-nighthunt-waves</id>
 <title>Night Hunt: five content waves in a day</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-nighthunt-waves/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: Night Hunt: five content waves in a day.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Night Hunt: five content waves in a day.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The arena now grows on an hourly content train. In one day it gained the Fullness wave, a camera rework, the Takamagahara Rift (Myth Wave A), beast-tide layers and time-condensing — and Wave 4, Soul Resonance, with tiered parries and a resonance gauge shared with your beast. Every wave passes a seeded test gate before it lands. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (nighthunt.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://nighthunt.dawnstudio.app/play/&quot;&gt;nighthunt.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Night Hunt: five content waves in a day.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The arena now grows on an hourly content train. In one day it gained the Fullness wave, a camera rework, the Takamagahara Rift (Myth Wave A), beast-tide layers and time-condensing — and Wave 4, Soul Resonance, with tiered parries and a resonance gauge shared with your beast. Every wave passes a seeded test gate before it lands. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (nighthunt.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://nighthunt.dawnstudio.app/play/&quot;&gt;nighthunt.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-progress-journal</id>
 <title>This changelog is now a progress journal</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-progress-journal/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: This changelog is now a progress journal.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: This changelog is now a progress journal.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Every shipped thing now gets a card: a plain-language title, a real picture of the product itself, and a door straight to it. From today, shipping and journaling are one action — if it is not in the journal, it did not ship. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://dawnstudio.app/&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: This changelog is now a progress journal.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Every shipped thing now gets a card: a plain-language title, a real picture of the product itself, and a door straight to it. From today, shipping and journaling are one action — if it is not in the journal, it did not ship. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-quality-gate-1</id>
 <title>First fleet quality gate — and nobody passed</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-quality-gate-1/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: First fleet quality gate — and nobody passed.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: First fleet quality gate — and nobody passed.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;All twelve games were graded against the S1–S9 quality gate borrowed from Supercell&amp;#39;s discipline. None passed everything: Sun Chaser and STARBREAKER scored best, Night Hunt worst — its camp page buries the one button that matters. Every failure has a named fix; two games were fixed on the spot. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (sunchaser.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://sunchaser.dawnstudio.app/&quot;&gt;sunchaser.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: First fleet quality gate — and nobody passed.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;All twelve games were graded against the S1–S9 quality gate borrowed from Supercell&amp;#39;s discipline. None passed everything: Sun Chaser and STARBREAKER scored best, Night Hunt worst — its camp page buries the one button that matters. Every failure has a named fix; two games were fixed on the spot. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (sunchaser.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://sunchaser.dawnstudio.app/&quot;&gt;sunchaser.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-starter-pack</id>
 <title>The $0.99 starter pack becomes fleet law</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-starter-pack/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: The $0.99 starter pack becomes fleet law.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: The $0.99 starter pack becomes fleet law.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Every Dawn game now gets a one-time starter pack: contents printed in full, worth five to ten times its price by the game&amp;#39;s own printed prices, zero randomness, no power for sale. Pactbound&amp;#39;s is live today — 300 pact-coins, 100 jade shards and one named spirit beast. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (pactbound.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://pactbound.dawnstudio.app/&quot;&gt;pactbound.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: The $0.99 starter pack becomes fleet law.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Every Dawn game now gets a one-time starter pack: contents printed in full, worth five to ten times its price by the game&amp;#39;s own printed prices, zero randomness, no power for sale. Pactbound&amp;#39;s is live today — 300 pact-coins, 100 jade shards and one named spirit beast. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (pactbound.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://pactbound.dawnstudio.app/&quot;&gt;pactbound.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-ten-games-live</id>
 <title>Ten JadeFall games go live in one day</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-ten-games-live/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: Ten JadeFall games go live in one day.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Ten JadeFall games go live in one day.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;STARBREAKER, Night Watcher, Pactbound, Beastbrawl, Sun Chaser, Fire and Hope, Emberhaven, Gods&amp;#39; Gambit, Night Detective and Goldenseam — ten games, each on its own site, in four languages, playable the moment the page opens. With Night Hunt and Orbfall, the JadeFall world now has twelve doors. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://dawnstudio.app/games&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: Ten JadeFall games go live in one day.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;STARBREAKER, Night Watcher, Pactbound, Beastbrawl, Sun Chaser, Fire and Hope, Emberhaven, Gods&amp;#39; Gambit, Night Detective and Goldenseam — ten games, each on its own site, in four languages, playable the moment the page opens. With Night Hunt and Orbfall, the JadeFall world now has twelve doors. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/games&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-30-treasures-published</id>
 <title>The Treasures, published</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-30-treasures-published/"/>
 <published>2026-11-30T00:00:00Z</published>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 30, 2026, Dawn Studio announced: The Treasures, published.</summary>
-<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: The Treasures, published.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How can one person ship this much, at this quality? The methods are now written down in public: the flywheels that turn research into product, the probe that turns every bug into a permanent test, the gates nothing ships without passing. None of it lives only in a chat room any more. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://dawnstudio.app/treasures&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 30, 2026, Dawn Studio announced: The Treasures, published.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How can one person ship this much, at this quality? The methods are now written down in public: the flywheels that turn research into product, the probe that turns every bug into a permanent test, the gates nothing ships without passing. None of it lives only in a chat room any more. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/treasures&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-29-nighthunt-born</id>
 <title>Night Hunt is born</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-29-nighthunt-born/"/>
 <published>2026-11-29T00:00:00Z</published>
-<updated>2026-11-29T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 29, 2026, Dawn Studio announced: Night Hunt is born.</summary>
-<content type="html">&lt;p&gt;On November 29, 2026, Dawn Studio announced: Night Hunt is born.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A real-time arena in the JadeFall world, built from zero to a live, installable PWA in a single day: 55+ monsters from the shared monster-core library, nine professions, four languages, one screen — and a test harness that has to be green before any of it ships. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (nighthunt.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://nighthunt.dawnstudio.app/&quot;&gt;nighthunt.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 29, 2026, Dawn Studio announced: Night Hunt is born.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A real-time arena in the JadeFall world, built from zero to a live, installable PWA in a single day: 55+ monsters from the shared monster-core library, nine professions, four languages, one screen — and a test harness that has to be green before any of it ships. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (nighthunt.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://nighthunt.dawnstudio.app/&quot;&gt;nighthunt.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-16-changelog-examples</id>
 <title>Changelog and Examples pages</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-16-changelog-examples/"/>
 <published>2026-11-16T00:00:00Z</published>
-<updated>2026-11-16T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 16, 2026, Dawn Studio announced: Changelog and Examples pages.</summary>
-<content type="html">&lt;p&gt;On November 16, 2026, Dawn Studio announced: Changelog and Examples pages.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This site gains the two pages it was missing: a public changelog, so what shipped is visible instead of buried, and an Examples page that shows each app doing a real job, step by step. The changelog is also available as Markdown and an RSS feed. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://dawnstudio.app/examples&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 16, 2026, Dawn Studio announced: Changelog and Examples pages.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This site gains the two pages it was missing: a public changelog, so what shipped is visible instead of buried, and an Examples page that shows each app doing a real job, step by step. The changelog is also available as Markdown and an RSS feed. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/examples&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-07-subdomains</id>
 <title>Every www and stray subdomain now lands on the main site</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-07-subdomains/"/>
 <published>2026-11-07T00:00:00Z</published>
-<updated>2026-11-07T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 7, 2026, Dawn Studio announced: Every www and stray subdomain now lands on the main site.</summary>
-<content type="html">&lt;p&gt;On November 7, 2026, Dawn Studio announced: Every www and stray subdomain now lands on the main site.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;App subdomains keep serving their app, while www.&amp;lt;app&amp;gt; and any other extra subdomain 301-redirect to the main Dawn Studio site, keeping the path and query intact. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://dawnstudio.app/&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 7, 2026, Dawn Studio announced: Every www and stray subdomain now lands on the main site.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;App subdomains keep serving their app, while www.&amp;lt;app&amp;gt; and any other extra subdomain 301-redirect to the main Dawn Studio site, keeping the path and query intact. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-05-disclosure-hub</id>
 <title>Disclosure hub and a homepage that follows the latest release</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-05-disclosure-hub/"/>
 <published>2026-11-05T00:00:00Z</published>
-<updated>2026-11-05T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 5, 2026, Dawn Studio announced: Disclosure hub and a homepage that follows the latest release.</summary>
-<content type="html">&lt;p&gt;On November 5, 2026, Dawn Studio announced: Disclosure hub and a homepage that follows the latest release.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A new /disclosure hub gathers the key milestones of the official UFO release programme with an FAQ, and the homepage now surfaces the latest release dynamically as new files land in the archive. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (realufo.org) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://realufo.org&quot;&gt;realufo.org&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 5, 2026, Dawn Studio announced: Disclosure hub and a homepage that follows the latest release.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A new /disclosure hub gathers the key milestones of the official UFO release programme with an FAQ, and the homepage now surfaces the latest release dynamically as new files land in the archive. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (realufo.org) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://realufo.org&quot;&gt;realufo.org&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-11-03-queue-search</id>
 <title>Smarter queue, bilingual search, original artists first</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-11-03-queue-search/"/>
 <published>2026-11-03T00:00:00Z</published>
-<updated>2026-11-03T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On November 3, 2026, Dawn Studio announced: Smarter queue, bilingual search, original artists first.</summary>
-<content type="html">&lt;p&gt;On November 3, 2026, Dawn Studio announced: Smarter queue, bilingual search, original artists first.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Tapping a song now keeps your queue by default (or rebuilds the Up Next tail, your choice in Settings). Bilingual titles are searched by their Chinese part, so songs resolve far more often, and automatic playback always prefers the original song by the original artist — never a cover in disguise. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (openmusic.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://openmusic.dawnstudio.app&quot;&gt;openmusic.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On November 3, 2026, Dawn Studio announced: Smarter queue, bilingual search, original artists first.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Tapping a song now keeps your queue by default (or rebuilds the Up Next tail, your choice in Settings). Bilingual titles are searched by their Chinese part, so songs resolve far more often, and automatic playback always prefers the original song by the original artist — never a cover in disguise. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (openmusic.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://openmusic.dawnstudio.app&quot;&gt;openmusic.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-10-29-privacy-404</id>
 <title>Privacy page and a real 404</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-10-29-privacy-404/"/>
 <published>2026-10-29T00:00:00Z</published>
-<updated>2026-10-29T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On October 29, 2026, Dawn Studio announced: Privacy page and a real 404.</summary>
-<content type="html">&lt;p&gt;On October 29, 2026, Dawn Studio announced: Privacy page and a real 404.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;dawnstudio.app now has a plain-language privacy page — no accounts, no cookies, cookieless analytics only — and unknown addresses return a proper 404 instead of the homepage. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://dawnstudio.app/privacy&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On October 29, 2026, Dawn Studio announced: Privacy page and a real 404.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;dawnstudio.app now has a plain-language privacy page — no accounts, no cookies, cookieless analytics only — and unknown addresses return a proper 404 instead of the homepage. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/privacy&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-10-25-auto-publish</id>
 <title>New official releases publish themselves</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-10-25-auto-publish/"/>
 <published>2026-10-25T00:00:00Z</published>
-<updated>2026-10-25T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On October 25, 2026, Dawn Studio announced: New official releases publish themselves.</summary>
-<content type="html">&lt;p&gt;On October 25, 2026, Dawn Studio announced: New official releases publish themselves.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;When a new batch of declassified files appears on the official source, it is archived and published on RealUFO automatically, and every figure on the site is computed live from the archive database. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (realufo.org) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://realufo.org&quot;&gt;realufo.org&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On October 25, 2026, Dawn Studio announced: New official releases publish themselves.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;When a new batch of declassified files appears on the official source, it is archived and published on RealUFO automatically, and every figure on the site is computed live from the archive database. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (realufo.org) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://realufo.org&quot;&gt;realufo.org&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-10-24-supporters-wall</id>
 <title>Public Supporters wall</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-10-24-supporters-wall/"/>
 <published>2026-10-24T00:00:00Z</published>
-<updated>2026-10-24T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On October 24, 2026, Dawn Studio announced: Public Supporters wall.</summary>
-<content type="html">&lt;p&gt;On October 24, 2026, Dawn Studio announced: Public Supporters wall.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Supporters who tip OpenMusic can now appear on a public Supporters wall — or stay hidden; the choice is theirs at verify time. Per-song downloads stay free for everyone. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (openmusic.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://openmusic.dawnstudio.app/supporters&quot;&gt;openmusic.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On October 24, 2026, Dawn Studio announced: Public Supporters wall.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Supporters who tip OpenMusic can now appear on a public Supporters wall — or stay hidden; the choice is theirs at verify time. Per-song downloads stay free for everyone. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (openmusic.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://openmusic.dawnstudio.app/supporters&quot;&gt;openmusic.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-10-23-academy-faq</id>
 <title>Academy lessons and FAQ, in three scripts</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-10-23-academy-faq/"/>
 <published>2026-10-23T00:00:00Z</published>
-<updated>2026-10-23T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On October 23, 2026, Dawn Studio announced: Academy lessons and FAQ, in three scripts.</summary>
-<content type="html">&lt;p&gt;On October 23, 2026, Dawn Studio announced: Academy lessons and FAQ, in three scripts.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The numerology site now carries its academy lessons and a plain-language FAQ in Traditional Chinese, Simplified Chinese and English, with tap-to-read classical references behind the key terms. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (numerology.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://numerology.dawnstudio.app&quot;&gt;numerology.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On October 23, 2026, Dawn Studio announced: Academy lessons and FAQ, in three scripts.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The numerology site now carries its academy lessons and a plain-language FAQ in Traditional Chinese, Simplified Chinese and English, with tap-to-read classical references behind the key terms. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (numerology.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://numerology.dawnstudio.app&quot;&gt;numerology.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-10-23-zhconvert-npm</id>
 <title>ZhConvert joins the shelf; libraries go public on npm</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-10-23-zhconvert-npm/"/>
 <published>2026-10-23T00:00:00Z</published>
-<updated>2026-10-23T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On October 23, 2026, Dawn Studio announced: ZhConvert joins the shelf; libraries go public on npm.</summary>
-<content type="html">&lt;p&gt;On October 23, 2026, Dawn Studio announced: ZhConvert joins the shelf; libraries go public on npm.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ZhConvert — Simplified ↔ Traditional conversion for text, Markdown, subtitles and JSON — joins the app shelf, and the small libraries extracted from our apps (@dawn-studio/auth, zh-convert, pronounce, ai-cache, drag-scroll, theme) are published on npm for anyone to use. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (zhconvert.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://zhconvert.dawnstudio.app&quot;&gt;zhconvert.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On October 23, 2026, Dawn Studio announced: ZhConvert joins the shelf; libraries go public on npm.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ZhConvert — Simplified ↔ Traditional conversion for text, Markdown, subtitles and JSON — joins the app shelf, and the small libraries extracted from our apps (@dawn-studio/auth, zh-convert, pronounce, ai-cache, drag-scroll, theme) are published on npm for anyone to use. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (zhconvert.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://zhconvert.dawnstudio.app&quot;&gt;zhconvert.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 <entry>
 <id>urn:opennews:2026-10-20-clipbin-mail</id>
 <title>ClipBin sends its own mail now</title>
 <link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-10-20-clipbin-mail/"/>
 <published>2026-10-20T00:00:00Z</published>
-<updated>2026-10-20T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <summary>On October 20, 2026, Dawn Studio announced: ClipBin sends its own mail now.</summary>
-<content type="html">&lt;p&gt;On October 20, 2026, Dawn Studio announced: ClipBin sends its own mail now.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ClipBin&amp;#39;s sign-in mail now comes from ClipBin&amp;#39;s own domain, the same rule every Dawn Studio app follows: each app speaks with its own voice. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (clipbin.dawnstudio.app) has not been checked by OpenNews yet. [Reported · &lt;a href=&quot;https://clipbin.dawnstudio.app&quot;&gt;clipbin.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;p&gt;On October 20, 2026, Dawn Studio announced: ClipBin sends its own mail now.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ClipBin&amp;#39;s sign-in mail now comes from ClipBin&amp;#39;s own domain, the same rule every Dawn Studio app follows: each app speaks with its own voice. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (clipbin.dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://clipbin.dawnstudio.app&quot;&gt;clipbin.dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
 </entry>
 </feed>

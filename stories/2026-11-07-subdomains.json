@@ -3,7 +3,7 @@
   "kind": "release",
   "status": "live",
   "published": "2026-11-07",
-  "updated": "2026-11-07",
+  "updated": "2026-12-09",
   "byline": "OpenNews · Dawn Studio",
   "title": {
     "en": "Every www and stray subdomain now lands on the main site",
@@ -55,8 +55,8 @@
     },
     {
       "text": {
-        "en": "The product page (dawnstudio.app) has not been checked by OpenNews yet.",
-        "zh": "OpenNews 尚未查核產品頁（dawnstudio.app）。"
+        "en": "The product page (dawnstudio.app) was reachable when OpenNews checked it.",
+        "zh": "OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。"
       },
       "source": {
         "url": "https://dawnstudio.app/",
@@ -66,7 +66,8 @@
           "zh": "去主頁"
         }
       },
-      "label": "reported",
+      "label": "verified",
+      "checkedAt": "2026-12-09",
       "basis": "link-check"
     }
   ],

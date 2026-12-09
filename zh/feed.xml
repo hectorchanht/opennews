@@ -12,7 +12,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-analytics-pilots</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：玩家數據基建：匿名、可關閉。</p><ul><li>全艦共用一套事件標準、一條數據管線：只有匿名 ID、零個人資料、唔錄影，每隻遊戲設定頁都有 opt-out 開關。夜獵同千契做首批試點已上線，接收端點驗證收得到。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（pactbound.dawnstudio.app）。 [報道中 · <a href="https://pactbound.dawnstudio.app/">pactbound.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：玩家數據基建：匿名、可關閉。</p><ul><li>全艦共用一套事件標準、一條數據管線：只有匿名 ID、零個人資料、唔錄影，每隻遊戲設定頁都有 opt-out 開關。夜獵同千契做首批試點已上線，接收端點驗證收得到。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（pactbound.dawnstudio.app）可以開啟。 [已證實 · <a href="https://pactbound.dawnstudio.app/">pactbound.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>推一個 commit，網站即刻上線</title>
@@ -20,7 +20,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-auto-deploy</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：推一個 commit，網站即刻上線。</p><ul><li>76 個站入面 48 個已接通 Git：推上去嘅 code 就係上咗線嘅 code，全自動，每次轉換前後都逐 byte 驗證一致。人手 upload 嗰套正式退役 — repo 入面係乜，世界見到就係乜。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（github.com）。 [報道中 · <a href="https://github.com/hectorchanht/dawn-studio">github.com</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：推一個 commit，網站即刻上線。</p><ul><li>76 個站入面 48 個已接通 Git：推上去嘅 code 就係上咗線嘅 code，全自動，每次轉換前後都逐 byte 驗證一致。人手 upload 嗰套正式退役 — repo 入面係乜，世界見到就係乜。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（github.com）可以開啟。 [已證實 · <a href="https://github.com/hectorchanht/dawn-studio">github.com</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>補做日：舊產品冇祖父豁免</title>
@@ -28,7 +28,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-backfill-day</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：補做日：舊產品冇祖父豁免。</p><ul><li>所有現有產品逐格對住每條共用標準重查 — 登記簿約 120 格重新標狀態，全部要有證據。連珠即日補返欠缺嘅數據 beacon、完整 media card 同真 logo 接線並上線。App 嗰邊剩低嘅缺口而家係數出嚟，唔係估出嚟。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（orbfall.dawnstudio.app）。 [報道中 · <a href="https://orbfall.dawnstudio.app/">orbfall.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：補做日：舊產品冇祖父豁免。</p><ul><li>所有現有產品逐格對住每條共用標準重查 — 登記簿約 120 格重新標狀態，全部要有證據。連珠即日補返欠缺嘅數據 beacon、完整 media card 同真 logo 接線並上線。App 嗰邊剩低嘅缺口而家係數出嚟，唔係估出嚟。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（orbfall.dawnstudio.app）可以開啟。 [已證實 · <a href="https://orbfall.dawnstudio.app/">orbfall.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>十一隻遊戲 Logo 全部定款</title>
@@ -36,7 +36,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-fleet-logos</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：十一隻遊戲 Logo 全部定款。</p><ul><li>十一個標誌全部定款：一隻一個 glyph、玉銅石黑底、縮到 16px 都認得出。金縷玉甲嗰面盾仲按卡通手感重畫，中央一粒大刻面玉核做主角。每個遊戲站而家都齊全套 — master、favicon、PWA icon 同 OG lockup。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（goldenseam.dawnstudio.app）。 [報道中 · <a href="https://goldenseam.dawnstudio.app/">goldenseam.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：十一隻遊戲 Logo 全部定款。</p><ul><li>十一個標誌全部定款：一隻一個 glyph、玉銅石黑底、縮到 16px 都認得出。金縷玉甲嗰面盾仲按卡通手感重畫，中央一粒大刻面玉核做主角。每個遊戲站而家都齊全套 — master、favicon、PWA icon 同 OG lockup。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（goldenseam.dawnstudio.app）可以開啟。 [已證實 · <a href="https://goldenseam.dawnstudio.app/">goldenseam.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>網站改版：一架四道門</title>
@@ -44,7 +44,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-four-doors</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：網站改版：一架四道門。</p><ul><li>dawnstudio.app 按訪客真正想搵嘅嘢重組：/games 放十二隻遊戲、/apps 放純軟件、/jadefall 做宇宙 hub、/open 放 Open 系列 — 每頁互相連結，頁尾有完整站內地圖。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（dawnstudio.app）。 [報道中 · <a href="https://dawnstudio.app/games">dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：網站改版：一架四道門。</p><ul><li>dawnstudio.app 按訪客真正想搵嘅嘢重組：/games 放十二隻遊戲、/apps 放純軟件、/jadefall 做宇宙 hub、/open 放 Open 系列 — 每頁互相連結，頁尾有完整站內地圖。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/games">dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>夜獵：一日連出五波內容</title>
@@ -52,7 +52,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-nighthunt-waves</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：夜獵：一日連出五波內容。</p><ul><li>競技場而家有每小時一波嘅內容列車。一日之內連出五波：Fullness、鏡頭改革、高天原裂境（神話 Wave A）、獸潮層同凝時 — 最新一波係 Wave 4 靈魂共鳴（同夥伴共享嘅共鳴值＋分階見切）。每一波都要過種子測試閘先上線。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（nighthunt.dawnstudio.app）。 [報道中 · <a href="https://nighthunt.dawnstudio.app/play/">nighthunt.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：夜獵：一日連出五波內容。</p><ul><li>競技場而家有每小時一波嘅內容列車。一日之內連出五波：Fullness、鏡頭改革、高天原裂境（神話 Wave A）、獸潮層同凝時 — 最新一波係 Wave 4 靈魂共鳴（同夥伴共享嘅共鳴值＋分階見切）。每一波都要過種子測試閘先上線。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（nighthunt.dawnstudio.app）可以開啟。 [已證實 · <a href="https://nighthunt.dawnstudio.app/play/">nighthunt.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>更新日誌升級做《進步誌》</title>
@@ -60,7 +60,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-progress-journal</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：更新日誌升級做《進步誌》。</p><ul><li>每件出貨嘅嘢都有一張卡：人話標題、產品自己嘅真圖、一條直達連結。由今日起，出貨同入誌係同一個動作 — 冇入誌，當冇出貨。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（dawnstudio.app）。 [報道中 · <a href="https://dawnstudio.app/">dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：更新日誌升級做《進步誌》。</p><ul><li>每件出貨嘅嘢都有一張卡：人話標題、產品自己嘅真圖、一條直達連結。由今日起，出貨同入誌係同一個動作 — 冇入誌，當冇出貨。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/">dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>質素閘首輪：冇一隻全過</title>
@@ -68,7 +68,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-quality-gate-1</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：質素閘首輪：冇一隻全過。</p><ul><li>十二隻遊戲全部行 Supercell 嗰套 S1–S9 質素閘。結果：冇一隻全過 — 逐日同破軍最好，夜獵最差（營地頁將最重要嗰粒掣埋咗）。每個死因都有名有修法，其中兩隻即場修好上線。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（sunchaser.dawnstudio.app）。 [報道中 · <a href="https://sunchaser.dawnstudio.app/">sunchaser.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：質素閘首輪：冇一隻全過。</p><ul><li>十二隻遊戲全部行 Supercell 嗰套 S1–S9 質素閘。結果：冇一隻全過 — 逐日同破軍最好，夜獵最差（營地頁將最重要嗰粒掣埋咗）。每個死因都有名有修法，其中兩隻即場修好上線。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（sunchaser.dawnstudio.app）可以開啟。 [已證實 · <a href="https://sunchaser.dawnstudio.app/">sunchaser.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>$0.99 新手禮包成為全艦標準</title>
@@ -76,7 +76,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-starter-pack</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：$0.99 新手禮包成為全艦標準。</p><ul><li>每隻 Dawn 遊戲都會有一個一次性新手禮包：內容全印明、按遊戲自己印出嘅價格值售價五至十倍、零隨機、唔賣戰力。千契嗰個今日上線 — 契金 300、玉屑 100，加一隻指定靈契「化貓連爪」。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（pactbound.dawnstudio.app）。 [報道中 · <a href="https://pactbound.dawnstudio.app/">pactbound.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：$0.99 新手禮包成為全艦標準。</p><ul><li>每隻 Dawn 遊戲都會有一個一次性新手禮包：內容全印明、按遊戲自己印出嘅價格值售價五至十倍、零隨機、唔賣戰力。千契嗰個今日上線 — 契金 300、玉屑 100，加一隻指定靈契「化貓連爪」。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（pactbound.dawnstudio.app）可以開啟。 [已證實 · <a href="https://pactbound.dawnstudio.app/">pactbound.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>玉降十隻遊戲同日上線</title>
@@ -84,7 +84,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-ten-games-live</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：玉降十隻遊戲同日上線。</p><ul><li>破軍、守夜、千契、獸鬥、逐日、薪火、營火、天弈、夜案、金縷玉甲 — 十隻遊戲，各自有自己個站、四種語言、開頁即玩。連埋夜獵同連珠，玉降世界而家有十二道門。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（dawnstudio.app）。 [報道中 · <a href="https://dawnstudio.app/games">dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：玉降十隻遊戲同日上線。</p><ul><li>破軍、守夜、千契、獸鬥、逐日、薪火、營火、天弈、夜案、金縷玉甲 — 十隻遊戲，各自有自己個站、四種語言、開頁即玩。連埋夜獵同連珠，玉降世界而家有十二道門。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/games">dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>《法寶總冊》公開</title>
@@ -92,7 +92,7 @@
 <guid isPermaLink="false">opennews:2026-11-30-treasures-published</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：《法寶總冊》公開。</p><ul><li>一個人點解可以做到咁多嘢、咁高質素？方法而家公開寫明：將研究變產品嘅飛輪、將每隻蟲變永久測試嘅探針、冇過閘就唔出貨嘅質素閘。呢啲法寶唔再只係留喺某個聊天室。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（dawnstudio.app）。 [報道中 · <a href="https://dawnstudio.app/treasures">dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 30 日宣布：《法寶總冊》公開。</p><ul><li>一個人點解可以做到咁多嘢、咁高質素？方法而家公開寫明：將研究變產品嘅飛輪、將每隻蟲變永久測試嘅探針、冇過閘就唔出貨嘅質素閘。呢啲法寶唔再只係留喺某個聊天室。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/treasures">dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>夜獵誕生</title>
@@ -100,7 +100,7 @@
 <guid isPermaLink="false">opennews:2026-11-29-nighthunt-born</guid>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 29 日宣布：夜獵誕生。</p><ul><li>玉降世界嘅即時競技場，一日之內由零起好、上線、仲可以安裝做 PWA：55+ 隻怪嚟自共用怪物核心庫、九個職業、四種語言、一個畫面 — 而所有嘢出貨之前，測試閘要全綠先得。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（nighthunt.dawnstudio.app）。 [報道中 · <a href="https://nighthunt.dawnstudio.app/">nighthunt.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 29 日宣布：夜獵誕生。</p><ul><li>玉降世界嘅即時競技場，一日之內由零起好、上線、仲可以安裝做 PWA：55+ 隻怪嚟自共用怪物核心庫、九個職業、四種語言、一個畫面 — 而所有嘢出貨之前，測試閘要全綠先得。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（nighthunt.dawnstudio.app）可以開啟。 [已證實 · <a href="https://nighthunt.dawnstudio.app/">nighthunt.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>Changelog 同 Examples 頁面</title>
@@ -108,7 +108,7 @@
 <guid isPermaLink="false">opennews:2026-11-16-changelog-examples</guid>
 <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 16 日宣布：Changelog 同 Examples 頁面。</p><ul><li>本站補返欠缺嘅兩頁：公開 changelog，令出咗嘅嘢睇得見，唔使掘；Examples 頁逐步示範每隻 app 做一件真工作。Changelog 另有 Markdown 版同 RSS feed。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（dawnstudio.app）。 [報道中 · <a href="https://dawnstudio.app/examples">dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 16 日宣布：Changelog 同 Examples 頁面。</p><ul><li>本站補返欠缺嘅兩頁：公開 changelog，令出咗嘅嘢睇得見，唔使掘；Examples 頁逐步示範每隻 app 做一件真工作。Changelog 另有 Markdown 版同 RSS feed。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/examples">dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>所有 www 同多餘子域名一律去主站</title>
@@ -116,7 +116,7 @@
 <guid isPermaLink="false">opennews:2026-11-07-subdomains</guid>
 <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 7 日宣布：所有 www 同多餘子域名一律去主站。</p><ul><li>App 子域名照常出自己嘅 app；www.&lt;app&gt; 同其他多餘子域名一律 301 去主站，路徑同 query 原封保留。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（dawnstudio.app）。 [報道中 · <a href="https://dawnstudio.app/">dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 7 日宣布：所有 www 同多餘子域名一律去主站。</p><ul><li>App 子域名照常出自己嘅 app；www.&lt;app&gt; 同其他多餘子域名一律 301 去主站，路徑同 query 原封保留。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/">dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>Disclosure 中心上線，主頁跟住最新解密走</title>
@@ -124,7 +124,7 @@
 <guid isPermaLink="false">opennews:2026-11-05-disclosure-hub</guid>
 <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 5 日宣布：Disclosure 中心上線，主頁跟住最新解密走。</p><ul><li>新嘅 /disclosure 中心集合官方 UFO 解密計劃嘅關鍵里程碑同 FAQ；主頁會隨住新檔案入庫，自動將最新一批解密推上首頁。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（realufo.org）。 [報道中 · <a href="https://realufo.org">realufo.org</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 5 日宣布：Disclosure 中心上線，主頁跟住最新解密走。</p><ul><li>新嘅 /disclosure 中心集合官方 UFO 解密計劃嘅關鍵里程碑同 FAQ；主頁會隨住新檔案入庫，自動將最新一批解密推上首頁。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（realufo.org）可以開啟。 [已證實 · <a href="https://realufo.org">realufo.org</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>更醒目嘅隊列、雙語搜尋、原唱優先</title>
@@ -132,7 +132,7 @@
 <guid isPermaLink="false">opennews:2026-11-03-queue-search</guid>
 <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 3 日宣布：更醒目嘅隊列、雙語搜尋、原唱優先。</p><ul><li>撳一首歌而家預設保留你嘅隊列（或者喺設定揀重建 Up Next 尾段）。雙語歌名按中文部分搜尋，搵中率大升；自動播放永遠優先原唱原作 — 唔會俾翻唱扮原唱呃到。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（openmusic.dawnstudio.app）。 [報道中 · <a href="https://openmusic.dawnstudio.app">openmusic.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 11 月 3 日宣布：更醒目嘅隊列、雙語搜尋、原唱優先。</p><ul><li>撳一首歌而家預設保留你嘅隊列（或者喺設定揀重建 Up Next 尾段）。雙語歌名按中文部分搜尋，搵中率大升；自動播放永遠優先原唱原作 — 唔會俾翻唱扮原唱呃到。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（openmusic.dawnstudio.app）可以開啟。 [已證實 · <a href="https://openmusic.dawnstudio.app">openmusic.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>私隱頁同真 404</title>
@@ -140,7 +140,7 @@
 <guid isPermaLink="false">opennews:2026-10-29-privacy-404</guid>
 <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 29 日宣布：私隱頁同真 404。</p><ul><li>dawnstudio.app 有咗人話版私隱頁 — 冇帳戶、冇 cookie、只用無 cookie 嘅分析；唔存在嘅地址會正正經經回 404，唔再扮主頁。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（dawnstudio.app）。 [報道中 · <a href="https://dawnstudio.app/privacy">dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 29 日宣布：私隱頁同真 404。</p><ul><li>dawnstudio.app 有咗人話版私隱頁 — 冇帳戶、冇 cookie、只用無 cookie 嘅分析；唔存在嘅地址會正正經經回 404，唔再扮主頁。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/privacy">dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>新解密檔案自動出版</title>
@@ -148,7 +148,7 @@
 <guid isPermaLink="false">opennews:2026-10-25-auto-publish</guid>
 <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 25 日宣布：新解密檔案自動出版。</p><ul><li>官方來源一有新一批解密檔案，RealUFO 就自動入庫兼出版；站上面每個數字都係由檔案庫即時計出嚟。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（realufo.org）。 [報道中 · <a href="https://realufo.org">realufo.org</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 25 日宣布：新解密檔案自動出版。</p><ul><li>官方來源一有新一批解密檔案，RealUFO 就自動入庫兼出版；站上面每個數字都係由檔案庫即時計出嚟。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（realufo.org）可以開啟。 [已證實 · <a href="https://realufo.org">realufo.org</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>公開 Supporters 牆</title>
@@ -156,7 +156,7 @@
 <guid isPermaLink="false">opennews:2026-10-24-supporters-wall</guid>
 <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 24 日宣布：公開 Supporters 牆。</p><ul><li>打賞 OpenMusic 嘅支持者而家可以上公開 Supporters 牆 — 或者隱藏，驗證嗰陣自己揀。每首歌逐首下載繼續人人免費。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（openmusic.dawnstudio.app）。 [報道中 · <a href="https://openmusic.dawnstudio.app/supporters">openmusic.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 24 日宣布：公開 Supporters 牆。</p><ul><li>打賞 OpenMusic 嘅支持者而家可以上公開 Supporters 牆 — 或者隱藏，驗證嗰陣自己揀。每首歌逐首下載繼續人人免費。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（openmusic.dawnstudio.app）可以開啟。 [已證實 · <a href="https://openmusic.dawnstudio.app/supporters">openmusic.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>學院課程同 FAQ，三種文字齊</title>
@@ -164,7 +164,7 @@
 <guid isPermaLink="false">opennews:2026-10-23-academy-faq</guid>
 <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 23 日宣布：學院課程同 FAQ，三種文字齊。</p><ul><li>命理站而家有齊學院課程同人話 FAQ：繁體、簡體、英文三種文字，關鍵術語後面仲有得撳開嚟睇嘅古典出處。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（numerology.dawnstudio.app）。 [報道中 · <a href="https://numerology.dawnstudio.app">numerology.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 23 日宣布：學院課程同 FAQ，三種文字齊。</p><ul><li>命理站而家有齊學院課程同人話 FAQ：繁體、簡體、英文三種文字，關鍵術語後面仲有得撳開嚟睇嘅古典出處。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（numerology.dawnstudio.app）可以開啟。 [已證實 · <a href="https://numerology.dawnstudio.app">numerology.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>ZhConvert 上架；函式庫上 npm 公開</title>
@@ -172,7 +172,7 @@
 <guid isPermaLink="false">opennews:2026-10-23-zhconvert-npm</guid>
 <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 23 日宣布：ZhConvert 上架；函式庫上 npm 公開。</p><ul><li>ZhConvert（簡繁轉換：文字、Markdown、字幕、JSON）正式上架；由各 app 抽出嚟嘅細函式庫（@dawn-studio/auth、zh-convert、pronounce、ai-cache、drag-scroll、theme）亦上咗 npm，任何人可用。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（zhconvert.dawnstudio.app）。 [報道中 · <a href="https://zhconvert.dawnstudio.app">zhconvert.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 23 日宣布：ZhConvert 上架；函式庫上 npm 公開。</p><ul><li>ZhConvert（簡繁轉換：文字、Markdown、字幕、JSON）正式上架；由各 app 抽出嚟嘅細函式庫（@dawn-studio/auth、zh-convert、pronounce、ai-cache、drag-scroll、theme）亦上咗 npm，任何人可用。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（zhconvert.dawnstudio.app）可以開啟。 [已證實 · <a href="https://zhconvert.dawnstudio.app">zhconvert.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 <item>
 <title>ClipBin 用自己域名寄信</title>
@@ -180,7 +180,7 @@
 <guid isPermaLink="false">opennews:2026-10-20-clipbin-mail</guid>
 <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
 <author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
-<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 20 日宣布：ClipBin 用自己域名寄信。</p><ul><li>ClipBin 嘅登入郵件而家由 ClipBin 自己嘅域名寄出 — 呢個係每隻 Dawn Studio app 都跟嘅規矩：每隻 app 用自己把聲講嘢。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 尚未查核產品頁（clipbin.dawnstudio.app）。 [報道中 · <a href="https://clipbin.dawnstudio.app">clipbin.dawnstudio.app</a>]</li></ul>]]></description>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 10 月 20 日宣布：ClipBin 用自己域名寄信。</p><ul><li>ClipBin 嘅登入郵件而家由 ClipBin 自己嘅域名寄出 — 呢個係每隻 Dawn Studio app 都跟嘅規矩：每隻 app 用自己把聲講嘢。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（clipbin.dawnstudio.app）可以開啟。 [已證實 · <a href="https://clipbin.dawnstudio.app">clipbin.dawnstudio.app</a>]</li></ul>]]></description>
 </item>
 </channel>
 </rss>
