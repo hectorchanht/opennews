@@ -30,6 +30,8 @@ jobs:
         with: { node-version: 22 }
       - run: node test.mjs
       - run: node check-page.mjs
+      - name: Dawn Chrome check (shared header/footer, fetched from dawnstudio.app)
+        run: node scripts/dawn-chrome.mjs check
 
   sync:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -39,9 +41,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node tools/sync.mjs
+      - run: node scripts/dawn-chrome.mjs sync
       - run: node build.mjs
       - run: node test.mjs
       - run: node check-page.mjs
+      - name: Dawn Chrome check (shared header/footer, fetched from dawnstudio.app)
+        run: node scripts/dawn-chrome.mjs check
       - name: Publish if the record changed
         run: |
           if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then echo "no change"; exit 0; fi

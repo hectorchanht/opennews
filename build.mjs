@@ -32,7 +32,6 @@ const UI = {
   subscribe: { en: 'Subscribe', zh: '訂閱' },
   latest: { en: 'Latest news', zh: '最新新聞' },
   seeAll: { en: 'All news →', zh: '全部新聞 →' },
-  footStudio: { en: 'Dawn Studio · Independent software. Facts free forever.', zh: 'Dawn Studio · 獨立軟件。事實永遠免費。' },
   ib: { product: { en: 'Product', zh: '產品' }, category: { en: 'Category', zh: '類別' }, announced: { en: 'Announced', zh: '公佈日期' }, link: { en: 'Link', zh: '連結' }, primarySource: { en: 'Primary source', zh: '主要來源' } },
   feedTitle: { en: 'OpenNews · Dawn Studio', zh: 'OpenNews · Dawn Studio（繁中）' },
   feedDesc: { en: 'News by the Wikipedia method: living articles, source labels, open corrections.', zh: '以維基百科方法做新聞：活文章、來源標籤、公開更正。' },
@@ -65,6 +64,7 @@ function head({ title, desc, path, image }) {
 <link rel="manifest" href="/manifest.webmanifest">
 ${feedLinks()}
 <link rel="stylesheet" href="/site.css">
+${chrome('style')}
 </head>`
 }
 
@@ -74,19 +74,27 @@ function feedLinks() {
   ].flatMap(([type, f, n]) => LANGS.map(l => `<link rel="alternate" type="${type}" title="OpenNews ${n}${l === 'zh' ? ' (繁中)' : ''}" href="${feedPath(l, f)}">`)).join('\n')
 }
 
-const header = `<header class="utility">
-  <a class="brand" href="/" aria-label="OpenNews home"><img src="/icon-192.png" alt="" width="40" height="40"><span>OpenNews</span> <span>· Dawn Studio</span></a>
-  <div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" aria-pressed="false">繁中</button></div>
-</header>`
+// The shared Dawn chrome (https://dawnstudio.app/lib/dawn-chrome/v1/dawn-chrome.mjs):
+// the landing owns the synced regions (`node scripts/dawn-chrome.mjs sync`) and every
+// generated page carries them byte-identical — never a hand-rolled header/footer here.
+const CHROME_RE = name => new RegExp(`<!--dawn-chrome:${name}-->[\\s\\S]*?<!--/dawn-chrome:${name}-->`)
+let CHROME = null
+export function chromeFrom(landing) {
+  const out = {}
+  for (const n of ['style', 'header', 'footer']) {
+    const m = landing.match(CHROME_RE(n))
+    if (!m) throw new Error(`index.html lost its dawn-chrome:${n} region (run node scripts/dawn-chrome.mjs sync)`)
+    out[n] = m[0]
+  }
+  return out
+}
+const chrome = n => { if (!CHROME) throw new Error('build(): chrome not loaded'); return CHROME[n] }
 
 function feedsBlock() {
   return `<div class="feeds">${LANGS.map(l => `<span data-l="${l}">${esc(UI.subscribe[l])}: <a href="${feedPath(l, 'feed.xml')}">RSS</a> · <a href="${feedPath(l, 'atom.xml')}">Atom</a> · <a href="${feedPath(l, 'feed.json')}">JSON Feed</a></span>`).join('')}</div>`
 }
 
-const footer = () => `<footer>
-  <p>${bi(UI.footStudio)}</p>
-  <div class="links"><a href="/news/">${bi(UI.news)}</a><a href="/feed.xml">RSS</a><a href="https://dawnstudio.app/changelog">Changelog</a><a href="https://dawnstudio.app/privacy.html">Privacy</a></div>
-</footer>
+const footer = () => `${chrome('footer')}
 <script src="/site.js" defer></script>
 <script src="/dawn-analytics.js" defer></script>
 </body>
@@ -111,7 +119,7 @@ function articlePage(s) {
     : `<p class="note">${bi(UI.noCorrections)}</p>`
   return `${head({ title: `${s.title.en} — OpenNews`, desc: s.lead.en, path, image: s.image })}
 <body>
-${header}
+${chrome('header')}
 <main class="wrap">
 <article data-id="${s.id}" data-published="${s.published}" data-updated="${s.updated}" data-status="${s.status}">
 <p class="crumb"><a href="/news/">${bi(UI.news)}</a></p>
@@ -142,7 +150,7 @@ function listItems(stories) {
 function newsIndex(stories) {
   return `${head({ title: 'All news — OpenNews', desc: UI.allIntro.en, path: '/news/' })}
 <body>
-${header}
+${chrome('header')}
 <main class="wrap">
 <h1 style="margin-top:32px">${bi(UI.allNews)}</h1>
 <p class="lead">${bi(UI.allIntro)}</p>
@@ -245,6 +253,7 @@ export function build({ root = ROOT, out = ROOT } = {}) {
   const stories = loadStories(join(root, 'stories'))
   const landing = readFileSync(join(root, 'index.html'), 'utf8')
   const files = new Map()
+  CHROME = chromeFrom(landing)
 
   if (!LATEST_RE.test(landing)) throw new Error('index.html lacks the <!-- LATEST:START/END --> markers')
   files.set('index.html', landing.replace(LATEST_RE, latestBlock(stories)))

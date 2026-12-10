@@ -181,3 +181,23 @@ test('shared layer comes from the landing, not a private copy', () => {
   const m = JSON.parse(readFileSync(join(ROOT, 'manifest.webmanifest'), 'utf8'))
   assert.equal(m.start_url, '/'); assert.ok(m.icons.length >= 1)
 })
+
+test('every generated page carries the shared Dawn chrome regions of the landing, byte-identical', () => {
+  const landing = readFileSync(join(ROOT, 'index.html'), 'utf8')
+  const pages = ['news/index.html', ...readdirSync(join(ROOT, 'news')).filter(f => f !== 'index.html').map(id => `news/${id}/index.html`)]
+  for (const n of ['style', 'header', 'footer']) {
+    const re = new RegExp(`<!--dawn-chrome:${n}-->[\\s\\S]*?<!--/dawn-chrome:${n}-->`)
+    const want = landing.match(re)?.[0]
+    assert.ok(want && want.includes(`data-dawn-chrome="${n}"`), `landing lost its ${n} region`)
+    for (const p of pages) assert.equal(readFileSync(join(ROOT, p), 'utf8').match(re)?.[0], want, `${p}: ${n} region differs from the landing`)
+  }
+  for (const p of pages) assert.doesNotMatch(readFileSync(join(ROOT, p), 'utf8').replace(/<!--dawn-chrome:(\w+)-->[\s\S]*?<!--\/dawn-chrome:\1-->/g, ''), /<(header|footer)\b/, `${p}: hand-rolled chrome`)
+})
+
+test('FAILS when the landing loses a chrome region (no silent chrome-less pages)', () => {
+  const dir = sandbox()
+  const p = join(dir, 'index.html')
+  writeFileSync(p, readFileSync(p, 'utf8').replace(/<!--dawn-chrome:footer-->[\s\S]*?<!--\/dawn-chrome:footer-->/, ''))
+  assert.throws(() => build({ root: dir, out: dir }), /dawn-chrome:footer region/)
+  rmSync(dir, { recursive: true })
+})

@@ -32,10 +32,7 @@
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55}
 .wrap{max-width:720px;margin:0 auto;padding:0 20px;min-width:0}
 a{color:var(--accent-soft)}
-header.utility{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);max-width:720px;margin:0 auto;padding:10px 20px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;min-width:0}
-.brand img{border-radius:9px;flex:none}
-.brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dawn-header__brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lang-switch{display:flex;gap:6px;flex:none}
 .lang-switch button{background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font:inherit;font-size:.85rem;cursor:pointer;max-width:100%}
 .lang-switch button[aria-pressed="true"]{color:var(--text);border-color:var(--accent)}
@@ -50,10 +47,6 @@ h2{font-family:var(--serif);font-size:1.5rem;margin:0 0 14px}
 .card p{margin:0 0 12px;overflow-wrap:anywhere}.card p:last-child{margin-bottom:0}
 .card ol{margin:0;padding-left:22px}.card li{margin-bottom:10px;overflow-wrap:anywhere}
 .goal{font-family:var(--serif);font-size:1.15rem;line-height:1.6}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 20px 40px;max-width:720px;margin-left:auto;margin-right:auto;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;color:var(--muted);font-size:.92rem}
-footer p{margin:0}
-footer .links{display:flex;gap:16px;flex-wrap:wrap}
-footer a{color:var(--muted);text-decoration:none}
 html:not([lang^="zh"]) [data-l="zh"],html[lang^="zh"] [data-l="en"]{display:none!important}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .list a.item{display:block;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;color:var(--text);text-decoration:none}
@@ -65,18 +58,41 @@ html:not([lang^="zh"]) [data-l="zh"],html[lang^="zh"] [data-l="en"]{display:none
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
   <link rel="canonical" href="https://opennews.dawnstudio.app/">
+<!--dawn-chrome:style-->
+<style data-dawn-chrome="style" data-v="1">
+header.dawn-header[data-dawn-chrome],footer.dawn-footer[data-dawn-chrome]{box-sizing:border-box;display:block;position:relative;width:100%;max-width:none;min-height:0;margin:0;padding:14px var(--dawn-pad,20px);background:var(--dawn-bg,transparent);color:inherit;font:inherit;border:0;flex:none}
+header.dawn-header[data-dawn-chrome]{margin-bottom:var(--dawn-gap,0);border-bottom:1px solid var(--dawn-line,color-mix(in srgb,currentColor 14%,transparent))}
+header.dawn-header--fixed[data-dawn-chrome]{position:fixed;top:0;left:0;right:0;z-index:50;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+header.dawn-header--sticky[data-dawn-chrome]{position:sticky;top:0;z-index:50;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.dawn-header__inner,.dawn-footer__inner{max-width:var(--dawn-max,1080px);margin:0 auto}
+.dawn-header__inner{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;min-height:44px}
+.dawn-header[data-dawn-chrome] .dawn-header__brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;color:inherit;font-weight:800;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.dawn-header__brand img{width:32px;height:32px;border-radius:8px;flex:none}
+.dawn-header__nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:0}
+.dawn-header[data-dawn-chrome] .dawn-header__nav a{color:inherit;opacity:.75;font-weight:600;text-decoration:none;white-space:nowrap}
+.dawn-header[data-dawn-chrome] .dawn-header__nav a:hover,.dawn-header[data-dawn-chrome] .dawn-header__nav a:focus-visible{opacity:1;color:var(--dawn-accent,inherit)}
+.dawn-header__actions{display:flex;align-items:center;gap:8px}
+@media (max-width:640px){.dawn-header__nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}}
+footer.dawn-footer[data-dawn-chrome]{margin-top:48px;padding-top:26px;padding-bottom:40px;border-top:1px solid var(--dawn-line,color-mix(in srgb,currentColor 14%,transparent));font-size:.875rem;line-height:1.6}
+.dawn-footer__inner{display:flex;flex-direction:column;gap:10px}
+.dawn-footer[data-dawn-chrome] p{margin:0;color:inherit}
+.dawn-footer__links,.dawn-footer__fleet{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0}
+.dawn-footer[data-dawn-chrome] a{color:inherit;opacity:.75;text-decoration:none}
+.dawn-footer[data-dawn-chrome] a:hover,.dawn-footer[data-dawn-chrome] a:focus-visible{opacity:1;color:var(--dawn-accent,inherit)}
+.dawn-footer[data-dawn-chrome] .dawn-footer__fleet a:first-child{font-weight:700;opacity:.9}
+.dawn-footer[data-dawn-chrome] .dawn-footer__legal{opacity:.6}
+</style>
+<!--/dawn-chrome:style-->
 </head>
 <body id="top">
-<header class="utility">
-  <a class="brand" href="#top" aria-label="OpenNews home">
-    <img src="/icon-192.png" alt="OpenNews logo" width="40" height="40">
-    <span>OpenNews</span> <span data-i18n="hall">· Dawn Studio</span>
-  </a>
-  <div class="lang-switch" role="group" aria-label="Language">
-    <button type="button" data-lang="en" aria-pressed="true">EN</button>
-    <button type="button" data-lang="zh" aria-pressed="false">繁中</button>
+<!--dawn-chrome:header-->
+<header class="dawn-header" data-dawn-chrome="header" style="--dawn-accent:#ff8a3d;--dawn-max:680px;--dawn-line:var(--line)">
+  <div class="dawn-header__inner">
+    <a class="dawn-header__brand" href="/" aria-label="OpenNews home"><img src="/icon-192.png" alt="" width="32" height="32"><span>OpenNews</span> <span>· Dawn Studio</span></a>
+    <div class="dawn-header__actions"><div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" aria-pressed="false">繁中</button></div></div>
   </div>
 </header>
+<!--/dawn-chrome:header-->
 <main class="wrap">
   <div class="hero">
     <p class="eyebrow" data-i18n="eyebrow">A Dawn Studio founding project</p>
@@ -101,19 +117,18 @@ html:not([lang^="zh"]) [data-l="zh"],html[lang^="zh"] [data-l="en"]{display:none
   <section><h2 data-i18n="goalH">End Goal</h2><div class="card"><p class="goal" data-i18n="goal">Every day's news at Wikipedia's information grade and summarisation power: one canonical, inspectable version of what actually happened — this world's 正史 (true record) — with trust that is inspectable, not asserted. News as a public good, free forever.</p></div></section>
   <section><h2 data-i18n="roadH">Roadmap</h2><div class="card"><ol><li data-i18n="r1">Founding grill decided (2026-12-07): Dawn-sourced news first, channels web → RSS → email → app, Dawn owns the subscriber list, facts free forever.</li><li data-i18n="r2">Shipped (v1) — living article pages (lead, infobox, source labels, visible correction history) for Dawn releases, derived from Dawn Studio's Progress Journal.</li><li data-i18n="r3">Shipped (v1) — RSS, Atom and JSON Feed (EN + 繁中) generated from the same article store on every publish; installable as an app (PWA).</li><li data-i18n="r4">Next — email digest: double opt-in, one-click unsubscribe, list never sold.</li><li data-i18n="r5">Later — world-news desks one at a time, each under the two-independent-sources rule; Global News Shorts reads the same canon.</li></ol></div></section>
 </main>
-<footer>
-  <p data-i18n="footStudio">Dawn Studio · Independent software.</p>
-  <div class="links">
-    <a href="https://dawnstudio.app/examples">Examples</a>
-    <a href="https://dawnstudio.app/changelog">Changelog</a>
-    <a href="https://dawnstudio.app/blog">Blog</a>
-    <a href="https://dawnstudio.app/canon">Canon</a>
-    <a href="https://dawnstudio.app/privacy.html">Privacy</a>
-    <a href="#top" aria-label="Back to top">↑<span class="sr-only">Back to top</span></a>
+<!--dawn-chrome:footer-->
+<footer class="dawn-footer" data-dawn-chrome="footer" style="--dawn-accent:#ff8a3d;--dawn-max:680px;--dawn-line:var(--line)">
+  <div class="dawn-footer__inner">
+    <p class="dawn-footer__product"><strong>OpenNews</strong> · <span data-l="en" lang="en">Dawn Studio · Independent software. Facts free forever.</span><span data-l="zh" lang="zh-Hant">Dawn Studio · 獨立軟件。事實永遠免費。</span></p>
+    <nav class="dawn-footer__links" aria-label="OpenNews"><a href="/news/"><span data-l="en" lang="en">News</span><span data-l="zh" lang="zh-Hant">新聞</span></a><a href="/feed.xml">RSS</a><a href="https://dawnstudio.app/examples">Examples</a><a href="https://dawnstudio.app/canon">Canon</a></nav>
+    <nav class="dawn-footer__fleet" aria-label="Dawn Studio"><a href="https://dawnstudio.app/">Dawn Studio</a><a href="https://dawnstudio.app/apps">Apps</a><a href="https://dawnstudio.app/games">Games</a><a href="https://dawnstudio.app/open">Open Series</a><a href="https://dawnstudio.app/blog">Blog</a><a href="https://dawnstudio.app/changelog">Changelog</a><a href="https://dawnstudio.app/privacy">Privacy</a></nav>
+    <p class="dawn-footer__legal">© 2026 Dawn Studio · Built in the open by one human + AI</p>
   </div>
 </footer>
+<!--/dawn-chrome:footer-->
 <script>
-const I18N={"hall": {"en": "· Dawn Studio", "zh": "· Dawn Studio"}, "eyebrow": {"en": "A Dawn Studio founding project", "zh": "Dawn Studio 立派項目"}, "status": {"en": "v1 live — living articles + RSS, Atom and JSON Feed", "zh": "v1 已上線 — 活文章及 RSS、Atom、JSON Feed"}, "whatH": {"en": "What it is", "zh": "呢個係咩"}, "goalH": {"en": "End Goal", "zh": "終極目標"}, "roadH": {"en": "Roadmap", "zh": "路線圖"}, "r1": {"en": "Founding grill decided (2026-12-07): Dawn-sourced news first, channels web → RSS → email → app, Dawn owns the subscriber list, facts free forever.", "zh": "立派審問已決（2026-12-07）：先發 Dawn 自家新聞；渠道次序 網頁 → RSS → 電郵 → App；訂閱名單由 Dawn 擁有；事實永遠免費。"}, "r2": {"en": "Shipped (v1) — living article pages (lead, infobox, source labels, visible correction history) for Dawn releases, derived from Dawn Studio's Progress Journal.", "zh": "已上線（v1）— 活文章頁（lead、infobox、來源標籤、公開更正紀錄），內容取自 Dawn Studio 進步誌之發佈。"}, "r3": {"en": "Shipped (v1) — RSS, Atom and JSON Feed (EN + 繁中) generated from the same article store on every publish; installable as an app (PWA).", "zh": "已上線（v1）— 每次發佈，由同一文章庫生成 RSS、Atom 及 JSON Feed（英文及繁中）；可安裝為 App（PWA）。"}, "r4": {"en": "Next — email digest: double opt-in, one-click unsubscribe, list never sold.", "zh": "其後 — 電郵摘要：雙重確認訂閱、一鍵退訂，名單永不出售。"}, "r5": {"en": "Later — world-news desks one at a time, each under the two-independent-sources rule; Global News Shorts reads the same canon.", "zh": "再後 — 世界新聞逐個版面開設，每版須守雙獨立來源原則；Global News Shorts 讀同一本正史。"}, "footStudio": {"en": "Dawn Studio · Independent software.", "zh": "Dawn Studio · 獨立軟件。"}, "w0": {"en": "News produced strictly by the Wikipedia method, not the feed method: a story is one canonical living page that converges toward truth as facts land — updated, corrected, with its history visible.", "zh": "嚴格用 Wikipedia 方法做新聞，唔用 feed 方法：一件事件得一版活文章，隨事實落地逐步趨向真相 —— 更新、更正、歷史全部可見。"}, "w1": {"en": "Every story opens with a lead that stands alone, and carries an infobox card: who / what / when / where / status / sources.", "zh": "每篇開頭有一個可獨立成立嘅 lead，同一個 infobox：邊個 / 咩事 / 幾時 / 邊度 / 狀態 / 來源。"}, "w2": {"en": "Every claim is sourced or labelled （已證實 / 報道中 / 未能核實）; corrections are part of the article, never silent edits. Opinion exists only in labelled sections, never blended into the report.", "zh": "每項主張都要有來源，或者標明（已證實 / 報道中 / 未能核實）；更正係文章嘅一部分，永不靜靜改。意見只准出現喺標明嘅欄目，永不混入報道。"}, "w3": {"en": "A rumour may appear only labelled as a rumour-under-checking （查證中）, never dressed as news. The crowd is not the audience of the verification layer — the crowd IS the verification layer.", "zh": "謠言只准以「查證中」標籤出現，永不扮成新聞。群眾唔係查證層嘅觀眾 —— 群眾本身就係查證層。"}, "w4": {"en": "Dogfood № 1 is the Dawn 日報 (daily paper): the day it runs at Wikipedia grade daily, OpenNews's engine is proven.", "zh": "Dogfood № 1 係 Dawn 日報：日報每日達到 Wikipedia 級數嗰日，OpenNews 嘅引擎就證明咗自己。"}, "w5": {"en": "Related surface: Global News Shorts (globalnewsshorts.dawnstudio.app) is a separate live video surface — the founding brief asks whether it is the video form of the same canon: one canon, two surfaces.", "zh": "相關版面：Global News Shorts（globalnewsshorts.dawnstudio.app）係另一個已上線嘅短片版面 —— 立派文件提出：會唔會係同一本正史嘅影像形態？一本正史，兩個版面。"}, "hero": {"en": "江湖多跑腿，正史得一本 — in a jianghu where rumours fly everywhere, OpenNews keeps one true record: no rumours, only the best version, after everyone's fact-check.", "zh": "江湖多跑腿，正史得一本 —— 謠言滿天飛嘅江湖入面，OpenNews 只留一本正史：無謠言，只有經眾人查證之後嘅最好版本。"}, "goal": {"en": "Every day's news at Wikipedia's information grade and summarisation power: one canonical, inspectable version of what actually happened — this world's 正史 (true record) — with trust that is inspectable, not asserted. News as a public good, free forever.", "zh": "每日新聞都達到 Wikipedia 嘅資訊級數同精煉摘要力：一件事件只有一個可查驗嘅正史版本 —— 呢個世界嘅正史 —— 信任係可查驗嘅，唔係靠宣稱。新聞係公共財，永遠免費。"}, "latestH": {"en": "Latest news", "zh": "最新新聞"}, "seeAll": {"en": "All news →", "zh": "全部新聞 →"}};
+const I18N={"eyebrow": {"en": "A Dawn Studio founding project", "zh": "Dawn Studio 立派項目"}, "status": {"en": "v1 live — living articles + RSS, Atom and JSON Feed", "zh": "v1 已上線 — 活文章及 RSS、Atom、JSON Feed"}, "whatH": {"en": "What it is", "zh": "呢個係咩"}, "goalH": {"en": "End Goal", "zh": "終極目標"}, "roadH": {"en": "Roadmap", "zh": "路線圖"}, "r1": {"en": "Founding grill decided (2026-12-07): Dawn-sourced news first, channels web → RSS → email → app, Dawn owns the subscriber list, facts free forever.", "zh": "立派審問已決（2026-12-07）：先發 Dawn 自家新聞；渠道次序 網頁 → RSS → 電郵 → App；訂閱名單由 Dawn 擁有；事實永遠免費。"}, "r2": {"en": "Shipped (v1) — living article pages (lead, infobox, source labels, visible correction history) for Dawn releases, derived from Dawn Studio's Progress Journal.", "zh": "已上線（v1）— 活文章頁（lead、infobox、來源標籤、公開更正紀錄），內容取自 Dawn Studio 進步誌之發佈。"}, "r3": {"en": "Shipped (v1) — RSS, Atom and JSON Feed (EN + 繁中) generated from the same article store on every publish; installable as an app (PWA).", "zh": "已上線（v1）— 每次發佈，由同一文章庫生成 RSS、Atom 及 JSON Feed（英文及繁中）；可安裝為 App（PWA）。"}, "r4": {"en": "Next — email digest: double opt-in, one-click unsubscribe, list never sold.", "zh": "其後 — 電郵摘要：雙重確認訂閱、一鍵退訂，名單永不出售。"}, "r5": {"en": "Later — world-news desks one at a time, each under the two-independent-sources rule; Global News Shorts reads the same canon.", "zh": "再後 — 世界新聞逐個版面開設，每版須守雙獨立來源原則；Global News Shorts 讀同一本正史。"}, "w0": {"en": "News produced strictly by the Wikipedia method, not the feed method: a story is one canonical living page that converges toward truth as facts land — updated, corrected, with its history visible.", "zh": "嚴格用 Wikipedia 方法做新聞，唔用 feed 方法：一件事件得一版活文章，隨事實落地逐步趨向真相 —— 更新、更正、歷史全部可見。"}, "w1": {"en": "Every story opens with a lead that stands alone, and carries an infobox card: who / what / when / where / status / sources.", "zh": "每篇開頭有一個可獨立成立嘅 lead，同一個 infobox：邊個 / 咩事 / 幾時 / 邊度 / 狀態 / 來源。"}, "w2": {"en": "Every claim is sourced or labelled （已證實 / 報道中 / 未能核實）; corrections are part of the article, never silent edits. Opinion exists only in labelled sections, never blended into the report.", "zh": "每項主張都要有來源，或者標明（已證實 / 報道中 / 未能核實）；更正係文章嘅一部分，永不靜靜改。意見只准出現喺標明嘅欄目，永不混入報道。"}, "w3": {"en": "A rumour may appear only labelled as a rumour-under-checking （查證中）, never dressed as news. The crowd is not the audience of the verification layer — the crowd IS the verification layer.", "zh": "謠言只准以「查證中」標籤出現，永不扮成新聞。群眾唔係查證層嘅觀眾 —— 群眾本身就係查證層。"}, "w4": {"en": "Dogfood № 1 is the Dawn 日報 (daily paper): the day it runs at Wikipedia grade daily, OpenNews's engine is proven.", "zh": "Dogfood № 1 係 Dawn 日報：日報每日達到 Wikipedia 級數嗰日，OpenNews 嘅引擎就證明咗自己。"}, "w5": {"en": "Related surface: Global News Shorts (globalnewsshorts.dawnstudio.app) is a separate live video surface — the founding brief asks whether it is the video form of the same canon: one canon, two surfaces.", "zh": "相關版面：Global News Shorts（globalnewsshorts.dawnstudio.app）係另一個已上線嘅短片版面 —— 立派文件提出：會唔會係同一本正史嘅影像形態？一本正史，兩個版面。"}, "hero": {"en": "江湖多跑腿，正史得一本 — in a jianghu where rumours fly everywhere, OpenNews keeps one true record: no rumours, only the best version, after everyone's fact-check.", "zh": "江湖多跑腿，正史得一本 —— 謠言滿天飛嘅江湖入面，OpenNews 只留一本正史：無謠言，只有經眾人查證之後嘅最好版本。"}, "goal": {"en": "Every day's news at Wikipedia's information grade and summarisation power: one canonical, inspectable version of what actually happened — this world's 正史 (true record) — with trust that is inspectable, not asserted. News as a public good, free forever.", "zh": "每日新聞都達到 Wikipedia 嘅資訊級數同精煉摘要力：一件事件只有一個可查驗嘅正史版本 —— 呢個世界嘅正史 —— 信任係可查驗嘅，唔係靠宣稱。新聞係公共財，永遠免費。"}, "latestH": {"en": "Latest news", "zh": "最新新聞"}, "seeAll": {"en": "All news →", "zh": "全部新聞 →"}};
 function setLang(l){document.documentElement.lang=l==="zh"?"zh-Hant":"en";
  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.getAttribute("data-i18n");if(I18N[k]&&I18N[k][l])el.textContent=I18N[k][l];});
  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.getAttribute("data-lang")===l?"true":"false"));}
