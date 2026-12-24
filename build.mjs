@@ -274,6 +274,7 @@ export function build({ root = ROOT, out = ROOT } = {}) {
     files.set(p + 'atom.xml', atom(stories, l))
     files.set(p + 'feed.json', jsonFeed(stories, l))
   }
+  files.set('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
   files.set('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>${SITE}/</loc></url>
