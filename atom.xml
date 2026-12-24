@@ -5,8 +5,35 @@
 <id>https://opennews.dawnstudio.app/atom.xml</id>
 <link rel="self" href="https://opennews.dawnstudio.app/atom.xml"/>
 <link rel="alternate" href="https://opennews.dawnstudio.app/"/>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-23T00:00:00Z</updated>
 <author><name>OpenNews · Dawn Studio</name></author>
+<entry>
+<id>urn:opennews:2026-12-23-real-logos-sweep</id>
+<title>Every shelf card now wears its real logo</title>
+<link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-12-23-real-logos-sweep/"/>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>On December 23, 2026, Dawn Studio announced: Every shelf card now wears its real logo.</summary>
+<content type="html">&lt;p&gt;On December 23, 2026, Dawn Studio announced: Every shelf card now wears its real logo.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The games, apps and Open Series shelves now show each product&amp;#39;s real logo before its title — no text glyphs standing in as marks. The same sweep fixed a pricing table that overflowed small phones, enlarged nav tap targets, removed glass blur from sticky toolbars, and pinned every fix with a failing-if-broken gate. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/games&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<id>urn:opennews:2026-12-03-pricing-page</id>
+<title>Pricing, in the open — almost everything is free</title>
+<link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-12-03-pricing-page/"/>
+<published>2026-12-03T00:00:00Z</published>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>On December 3, 2026, Dawn Studio announced: Pricing, in the open — almost everything is free.</summary>
+<content type="html">&lt;p&gt;On December 3, 2026, Dawn Studio announced: Pricing, in the open — almost everything is free.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A public pricing page now lists what every Dawn Studio product costs: almost everything is free, and HuntSteals memberships are Free / US$19.99 / US$39.99 per month. Machine-readable versions ship alongside as pricing.json and pricing.md, so agents can read the same truth humans do. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/pricing&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<id>urn:opennews:2026-12-01-thorn-founded</id>
+<title>Thorn Studio founded — Dawn&#39;s Rust line</title>
+<link rel="alternate" href="https://opennews.dawnstudio.app/news/2026-12-01-thorn-founded/"/>
+<published>2026-12-01T00:00:00Z</published>
+<updated>2026-12-01T00:00:00Z</updated>
+<summary>On December 1, 2026, Dawn Studio announced: Thorn Studio founded — Dawn&#39;s Rust line.</summary>
+<content type="html">&lt;p&gt;On December 1, 2026, Dawn Studio announced: Thorn Studio founded — Dawn&amp;#39;s Rust line.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Thorn Studio is Dawn Studio&amp;#39;s Rust line, live at /thorn with its end goal, roadmap and honest status. Crate one, thorn-lrc — a timed-lyrics parser — already runs live in the browser as WebAssembly. [Verified · &lt;a href=&quot;https://dawnstudio.app/changelog&quot;&gt;Dawn Studio&lt;/a&gt;]&lt;/li&gt;&lt;li&gt;The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · &lt;a href=&quot;https://dawnstudio.app/thorn&quot;&gt;dawnstudio.app&lt;/a&gt;]&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
 <entry>
 <id>urn:opennews:2026-11-30-analytics-pilots</id>
 <title>Player data, done honestly</title>

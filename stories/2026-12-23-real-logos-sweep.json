@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-23-real-logos-sweep",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Every shelf card now wears its real logo",
+    "zh": "每個貨架卡而家都用返自己嘅真 logo"
+  },
+  "lead": {
+    "en": "On December 23, 2026, Dawn Studio announced: Every shelf card now wears its real logo.",
+    "zh": "Dawn Studio 於 2026 年 12 月 23 日宣布：每個貨架卡而家都用返自己嘅真 logo。"
+  },
+  "image": "https://dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Dawn Studio",
+      "zh": "Dawn Studio"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "December 23, 2026",
+      "zh": "2026 年 12 月 23 日"
+    },
+    "link": {
+      "en": "https://dawnstudio.app/games",
+      "zh": "https://dawnstudio.app/games"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "The games, apps and Open Series shelves now show each product's real logo before its title — no text glyphs standing in as marks. The same sweep fixed a pricing table that overflowed small phones, enlarged nav tap targets, removed glass blur from sticky toolbars, and pinned every fix with a failing-if-broken gate.",
+        "zh": "遊戲、apps 同 Open Series 貨架而家喺標題前面顯示每個產品自己嘅真 logo — 唔再用文字字形扮標誌。同一次 sweep 修好咗 pricing 表格喺細電話爆版、加大導航點擊範圍、移除 sticky toolbar 嘅玻璃模糊，並用 gate 釘死每一項修復。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (dawnstudio.app) was reachable when OpenNews checked it.",
+        "zh": "OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/games",
+        "publisher": "dawnstudio.app",
+        "title": {
+          "en": "Browse the shelves",
+          "zh": "去睇貨架"
+        }
+      },
+      "label": "verified",
+      "checkedAt": "2026-12-24",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "real-logos-sweep",
+    "hash": "9db8e243c3edc5ab",
+    "fields": {
+      "d": "2026-12-23",
+      "cat": "infra",
+      "tag": "Dawn Studio",
+      "slug": "real-logos-sweep",
+      "tEn": "Every shelf card now wears its real logo",
+      "tZh": "每個貨架卡而家都用返自己嘅真 logo",
+      "xEn": "The games, apps and Open Series shelves now show each product's real logo before its title — no text glyphs standing in as marks. The same sweep fixed a pricing table that overflowed small phones, enlarged nav tap targets, removed glass blur from sticky toolbars, and pinned every fix with a failing-if-broken gate.",
+      "xZh": "遊戲、apps 同 Open Series 貨架而家喺標題前面顯示每個產品自己嘅真 logo — 唔再用文字字形扮標誌。同一次 sweep 修好咗 pricing 表格喺細電話爆版、加大導航點擊範圍、移除 sticky toolbar 嘅玻璃模糊，並用 gate 釘死每一項修復。",
+      "img": "https://dawnstudio.app/og.png",
+      "url": "https://dawnstudio.app/games"
+    }
+  }
+}

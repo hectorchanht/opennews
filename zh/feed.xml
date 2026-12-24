@@ -7,6 +7,30 @@
 <description>以維基百科方法做新聞：活文章、來源標籤、公開更正。</description>
 <language>zh-Hant</language>
 <item>
+<title>每個貨架卡而家都用返自己嘅真 logo</title>
+<link>https://opennews.dawnstudio.app/news/2026-12-23-real-logos-sweep/?lang=zh</link>
+<guid isPermaLink="false">opennews:2026-12-23-real-logos-sweep</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 12 月 23 日宣布：每個貨架卡而家都用返自己嘅真 logo。</p><ul><li>遊戲、apps 同 Open Series 貨架而家喺標題前面顯示每個產品自己嘅真 logo — 唔再用文字字形扮標誌。同一次 sweep 修好咗 pricing 表格喺細電話爆版、加大導航點擊範圍、移除 sticky toolbar 嘅玻璃模糊，並用 gate 釘死每一項修復。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/games">dawnstudio.app</a>]</li></ul>]]></description>
+</item>
+<item>
+<title>收費公開 — 幾乎所有嘢都免費</title>
+<link>https://opennews.dawnstudio.app/news/2026-12-03-pricing-page/?lang=zh</link>
+<guid isPermaLink="false">opennews:2026-12-03-pricing-page</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 12 月 3 日宣布：收費公開 — 幾乎所有嘢都免費。</p><ul><li>公開收費頁而家列明每個 Dawn Studio 產品嘅價錢：幾乎所有嘢都免費，HuntSteals 會籍係免費／US$19.99／US$39.99 每月。仲有 pricing.json 同 pricing.md 俾機器讀 — agent 同人睇到同一份真相。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/pricing">dawnstudio.app</a>]</li></ul>]]></description>
+</item>
+<item>
+<title>Thorn Studio 成立 — Dawn 嘅 Rust 線</title>
+<link>https://opennews.dawnstudio.app/news/2026-12-01-thorn-founded/?lang=zh</link>
+<guid isPermaLink="false">opennews:2026-12-01-thorn-founded</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<author>noreply@dawnstudio.app (OpenNews · Dawn Studio)</author>
+<description><![CDATA[<p>Dawn Studio 於 2026 年 12 月 1 日宣布：Thorn Studio 成立 — Dawn 嘅 Rust 線。</p><ul><li>Thorn Studio 係 Dawn Studio 嘅 Rust 線，喺 /thorn 上線，寫明終極目標、路線圖同老實狀態。第一個 crate thorn-lrc（逐字歌詞解析器）已經用 WebAssembly 喺瀏覽器即時運行。 [已證實 · <a href="https://dawnstudio.app/changelog">Dawn Studio</a>]</li><li>OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。 [已證實 · <a href="https://dawnstudio.app/thorn">dawnstudio.app</a>]</li></ul>]]></description>
+</item>
+<item>
 <title>玩家數據基建：匿名、可關閉</title>
 <link>https://opennews.dawnstudio.app/news/2026-11-30-analytics-pilots/?lang=zh</link>
 <guid isPermaLink="false">opennews:2026-11-30-analytics-pilots</guid>

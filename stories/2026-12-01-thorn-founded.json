@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-01-thorn-founded",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Thorn Studio founded — Dawn's Rust line",
+    "zh": "Thorn Studio 成立 — Dawn 嘅 Rust 線"
+  },
+  "lead": {
+    "en": "On December 1, 2026, Dawn Studio announced: Thorn Studio founded — Dawn's Rust line.",
+    "zh": "Dawn Studio 於 2026 年 12 月 1 日宣布：Thorn Studio 成立 — Dawn 嘅 Rust 線。"
+  },
+  "image": "https://dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Thorn Studio",
+      "zh": "Thorn Studio"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "December 1, 2026",
+      "zh": "2026 年 12 月 1 日"
+    },
+    "link": {
+      "en": "https://dawnstudio.app/thorn",
+      "zh": "https://dawnstudio.app/thorn"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "Thorn Studio is Dawn Studio's Rust line, live at /thorn with its end goal, roadmap and honest status. Crate one, thorn-lrc — a timed-lyrics parser — already runs live in the browser as WebAssembly.",
+        "zh": "Thorn Studio 係 Dawn Studio 嘅 Rust 線，喺 /thorn 上線，寫明終極目標、路線圖同老實狀態。第一個 crate thorn-lrc（逐字歌詞解析器）已經用 WebAssembly 喺瀏覽器即時運行。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (dawnstudio.app) was reachable when OpenNews checked it.",
+        "zh": "OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/thorn",
+        "publisher": "dawnstudio.app",
+        "title": {
+          "en": "Visit Thorn Studio",
+          "zh": "去 Thorn Studio"
+        }
+      },
+      "label": "verified",
+      "checkedAt": "2026-12-24",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "thorn-founded",
+    "hash": "ed504f22390ad4d7",
+    "fields": {
+      "d": "2026-12-01",
+      "cat": "infra",
+      "tag": "Thorn Studio",
+      "slug": "thorn-founded",
+      "tEn": "Thorn Studio founded — Dawn's Rust line",
+      "tZh": "Thorn Studio 成立 — Dawn 嘅 Rust 線",
+      "xEn": "Thorn Studio is Dawn Studio's Rust line, live at /thorn with its end goal, roadmap and honest status. Crate one, thorn-lrc — a timed-lyrics parser — already runs live in the browser as WebAssembly.",
+      "xZh": "Thorn Studio 係 Dawn Studio 嘅 Rust 線，喺 /thorn 上線，寫明終極目標、路線圖同老實狀態。第一個 crate thorn-lrc（逐字歌詞解析器）已經用 WebAssembly 喺瀏覽器即時運行。",
+      "img": "https://dawnstudio.app/og.png",
+      "url": "https://dawnstudio.app/thorn"
+    }
+  }
+}

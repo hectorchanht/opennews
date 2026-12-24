@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-03-pricing-page",
+  "kind": "release",
+  "status": "live",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "byline": "OpenNews · Dawn Studio",
+  "title": {
+    "en": "Pricing, in the open — almost everything is free",
+    "zh": "收費公開 — 幾乎所有嘢都免費"
+  },
+  "lead": {
+    "en": "On December 3, 2026, Dawn Studio announced: Pricing, in the open — almost everything is free.",
+    "zh": "Dawn Studio 於 2026 年 12 月 3 日宣布：收費公開 — 幾乎所有嘢都免費。"
+  },
+  "image": "https://dawnstudio.app/og.png",
+  "infobox": {
+    "product": {
+      "en": "Dawn Studio",
+      "zh": "Dawn Studio"
+    },
+    "category": {
+      "en": "Infrastructure",
+      "zh": "基建"
+    },
+    "announced": {
+      "en": "December 3, 2026",
+      "zh": "2026 年 12 月 3 日"
+    },
+    "link": {
+      "en": "https://dawnstudio.app/pricing",
+      "zh": "https://dawnstudio.app/pricing"
+    },
+    "primarySource": {
+      "en": "Dawn Studio's Progress Journal",
+      "zh": "Dawn Studio 進步誌"
+    }
+  },
+  "claims": [
+    {
+      "text": {
+        "en": "A public pricing page now lists what every Dawn Studio product costs: almost everything is free, and HuntSteals memberships are Free / US$19.99 / US$39.99 per month. Machine-readable versions ship alongside as pricing.json and pricing.md, so agents can read the same truth humans do.",
+        "zh": "公開收費頁而家列明每個 Dawn Studio 產品嘅價錢：幾乎所有嘢都免費，HuntSteals 會籍係免費／US$19.99／US$39.99 每月。仲有 pricing.json 同 pricing.md 俾機器讀 — agent 同人睇到同一份真相。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/changelog",
+        "publisher": "Dawn Studio",
+        "title": {
+          "en": "Progress Journal",
+          "zh": "進步誌"
+        }
+      },
+      "label": "verified",
+      "basis": "primary-source"
+    },
+    {
+      "text": {
+        "en": "The product page (dawnstudio.app) was reachable when OpenNews checked it.",
+        "zh": "OpenNews 查核時，產品頁（dawnstudio.app）可以開啟。"
+      },
+      "source": {
+        "url": "https://dawnstudio.app/pricing",
+        "publisher": "dawnstudio.app",
+        "title": {
+          "en": "See pricing",
+          "zh": "睇收費"
+        }
+      },
+      "label": "verified",
+      "checkedAt": "2026-12-24",
+      "basis": "link-check"
+    }
+  ],
+  "corrections": [],
+  "derivedFrom": {
+    "owner": "dawnstudio.app changelog",
+    "url": "https://dawnstudio.app/changelog",
+    "entry": "pricing-page",
+    "hash": "586623b06354ada9",
+    "fields": {
+      "d": "2026-12-03",
+      "cat": "infra",
+      "tag": "Dawn Studio",
+      "slug": "pricing-page",
+      "tEn": "Pricing, in the open — almost everything is free",
+      "tZh": "收費公開 — 幾乎所有嘢都免費",
+      "xEn": "A public pricing page now lists what every Dawn Studio product costs: almost everything is free, and HuntSteals memberships are Free / US$19.99 / US$39.99 per month. Machine-readable versions ship alongside as pricing.json and pricing.md, so agents can read the same truth humans do.",
+      "xZh": "公開收費頁而家列明每個 Dawn Studio 產品嘅價錢：幾乎所有嘢都免費，HuntSteals 會籍係免費／US$19.99／US$39.99 每月。仲有 pricing.json 同 pricing.md 俾機器讀 — agent 同人睇到同一份真相。",
+      "img": "https://dawnstudio.app/og.png",
+      "url": "https://dawnstudio.app/pricing"
+    }
+  }
+}

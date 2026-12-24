@@ -12,6 +12,75 @@
   ],
   "items": [
     {
+      "id": "opennews:2026-12-23-real-logos-sweep",
+      "url": "https://opennews.dawnstudio.app/news/2026-12-23-real-logos-sweep/",
+      "title": "Every shelf card now wears its real logo",
+      "summary": "On December 23, 2026, Dawn Studio announced: Every shelf card now wears its real logo.",
+      "content_html": "<p>On December 23, 2026, Dawn Studio announced: Every shelf card now wears its real logo.</p><ul><li>The games, apps and Open Series shelves now show each product&#39;s real logo before its title — no text glyphs standing in as marks. The same sweep fixed a pricing table that overflowed small phones, enlarged nav tap targets, removed glass blur from sticky toolbars, and pinned every fix with a failing-if-broken gate. [Verified · <a href=\"https://dawnstudio.app/changelog\">Dawn Studio</a>]</li><li>The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · <a href=\"https://dawnstudio.app/games\">dawnstudio.app</a>]</li></ul>",
+      "image": "https://dawnstudio.app/og.png",
+      "date_published": "2026-12-23T00:00:00Z",
+      "date_modified": "2026-12-23T00:00:00Z",
+      "_opennews": {
+        "status": "live",
+        "claims": [
+          {
+            "label": "verified",
+            "source": "https://dawnstudio.app/changelog"
+          },
+          {
+            "label": "verified",
+            "source": "https://dawnstudio.app/games"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opennews:2026-12-03-pricing-page",
+      "url": "https://opennews.dawnstudio.app/news/2026-12-03-pricing-page/",
+      "title": "Pricing, in the open — almost everything is free",
+      "summary": "On December 3, 2026, Dawn Studio announced: Pricing, in the open — almost everything is free.",
+      "content_html": "<p>On December 3, 2026, Dawn Studio announced: Pricing, in the open — almost everything is free.</p><ul><li>A public pricing page now lists what every Dawn Studio product costs: almost everything is free, and HuntSteals memberships are Free / US$19.99 / US$39.99 per month. Machine-readable versions ship alongside as pricing.json and pricing.md, so agents can read the same truth humans do. [Verified · <a href=\"https://dawnstudio.app/changelog\">Dawn Studio</a>]</li><li>The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · <a href=\"https://dawnstudio.app/pricing\">dawnstudio.app</a>]</li></ul>",
+      "image": "https://dawnstudio.app/og.png",
+      "date_published": "2026-12-03T00:00:00Z",
+      "date_modified": "2026-12-03T00:00:00Z",
+      "_opennews": {
+        "status": "live",
+        "claims": [
+          {
+            "label": "verified",
+            "source": "https://dawnstudio.app/changelog"
+          },
+          {
+            "label": "verified",
+            "source": "https://dawnstudio.app/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opennews:2026-12-01-thorn-founded",
+      "url": "https://opennews.dawnstudio.app/news/2026-12-01-thorn-founded/",
+      "title": "Thorn Studio founded — Dawn's Rust line",
+      "summary": "On December 1, 2026, Dawn Studio announced: Thorn Studio founded — Dawn's Rust line.",
+      "content_html": "<p>On December 1, 2026, Dawn Studio announced: Thorn Studio founded — Dawn&#39;s Rust line.</p><ul><li>Thorn Studio is Dawn Studio&#39;s Rust line, live at /thorn with its end goal, roadmap and honest status. Crate one, thorn-lrc — a timed-lyrics parser — already runs live in the browser as WebAssembly. [Verified · <a href=\"https://dawnstudio.app/changelog\">Dawn Studio</a>]</li><li>The product page (dawnstudio.app) was reachable when OpenNews checked it. [Verified · <a href=\"https://dawnstudio.app/thorn\">dawnstudio.app</a>]</li></ul>",
+      "image": "https://dawnstudio.app/og.png",
+      "date_published": "2026-12-01T00:00:00Z",
+      "date_modified": "2026-12-01T00:00:00Z",
+      "_opennews": {
+        "status": "live",
+        "claims": [
+          {
+            "label": "verified",
+            "source": "https://dawnstudio.app/changelog"
+          },
+          {
+            "label": "verified",
+            "source": "https://dawnstudio.app/thorn"
+          }
+        ]
+      }
+    },
+    {
       "id": "opennews:2026-11-30-analytics-pilots",
       "url": "https://opennews.dawnstudio.app/news/2026-11-30-analytics-pilots/",
       "title": "Player data, done honestly",
