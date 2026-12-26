@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "include": [
+    "/*"
+  ],
+  "exclude": [
+    "/",
+    "/404",
+    "/atom.xml",
+    "/dawn-analytics.js",
+    "/dawn-chrome.json",
+    "/favicon.svg",
+    "/feed.json",
+    "/feed.xml",
+    "/icon-192.png",
+    "/manifest.webmanifest",
+    "/news/*",
+    "/og.png",
+    "/robots.txt",
+    "/site.css",
+    "/site.js",
+    "/sitemap.xml",
+    "/stories/*",
+    "/sw.js",
+    "/zh/*"
+  ]
+}

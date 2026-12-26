@@ -1,0 +1,8 @@
+{
+  "host": "opennews.dawnstudio.app",
+  "functions": [],
+  "private": [
+    "lib/"
+  ],
+  "public": {}
+}
