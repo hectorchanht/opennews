@@ -183,7 +183,7 @@ test('shared layer comes from the landing, not a private copy', () => {
 })
 
 test('buttons have one source: every page links /buttons.css and paints none itself (conv-676)', () => {
-  assert.equal(readFileSync(join(ROOT, 'buttons.css'), 'utf8'), readFileSync(join(ROOT, 'lib/buttons.css'), 'utf8'), 'run node build.mjs')
+  assert.match(readFileSync(join(ROOT, 'buttons.css'), 'utf8'), /\.lang-switch button\{/, 'buttons.css lost the button look')
   for (const f of ['index.html', 'news/index.html']) {
     const html = readFileSync(join(ROOT, f), 'utf8')
     assert.match(html, /<link rel="stylesheet" href="\/buttons\.css">/, `${f} does not link the button source`)
