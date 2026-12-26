@@ -63,6 +63,7 @@ function head({ title, desc, path, image }) {
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 ${feedLinks()}
+<link rel="stylesheet" href="/buttons.css">
 <link rel="stylesheet" href="/site.css">
 ${chrome('style')}
 </head>`
@@ -262,6 +263,7 @@ export function build({ root = ROOT, out = ROOT } = {}) {
   const tokens = landing.match(/:root\{[^}]*\}/)?.[0]
   if (!tokens) throw new Error('index.html lost its :root design tokens')
   files.set('site.css', readFileSync(join(root, 'lib/site.css'), 'utf8').replace('/*TOKENS*/', tokens))
+  files.set('buttons.css', readFileSync(join(root, 'lib/buttons.css'), 'utf8'))
   const da = landing.match(/<!-- Dawn Analytics[^\n]*\n<script>\n([\s\S]*?)<\/script>/)?.[1]
   if (!da || !da.includes('window.DA')) throw new Error('index.html lost its Dawn Analytics module')
   files.set('dawn-analytics.js', da)

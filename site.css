@@ -6,8 +6,6 @@ a{color:var(--accent-soft)}
 .wrap{max-width:720px;margin:0 auto;padding:0 20px;min-width:0}
 .dawn-header__brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lang-switch{display:flex;gap:6px;flex:none}
-.lang-switch button{background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font:inherit;font-size:.85rem;cursor:pointer}
-.lang-switch button[aria-pressed="true"]{color:var(--text);border-color:var(--accent)}
 .crumb{margin:28px 0 8px;font-size:.88rem;color:var(--muted)}.crumb a{color:var(--muted)}
 h1{font-family:var(--serif);font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.15;margin:0 0 12px;overflow-wrap:anywhere}
 h2{font-family:var(--serif);font-size:1.3rem;margin:34px 0 12px}

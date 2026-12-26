@@ -182,6 +182,16 @@ test('shared layer comes from the landing, not a private copy', () => {
   assert.equal(m.start_url, '/'); assert.ok(m.icons.length >= 1)
 })
 
+test('buttons have one source: every page links /buttons.css and paints none itself (conv-676)', () => {
+  assert.equal(readFileSync(join(ROOT, 'buttons.css'), 'utf8'), readFileSync(join(ROOT, 'lib/buttons.css'), 'utf8'), 'run node build.mjs')
+  for (const f of ['index.html', 'news/index.html']) {
+    const html = readFileSync(join(ROOT, f), 'utf8')
+    assert.match(html, /<link rel="stylesheet" href="\/buttons\.css">/, `${f} does not link the button source`)
+    assert.doesNotMatch(html, /\bbutton\{/, `${f} paints its own buttons`)
+  }
+  assert.doesNotMatch(readFileSync(join(ROOT, 'site.css'), 'utf8'), /\bbutton\{/, 'site.css paints its own buttons')
+})
+
 test('every generated page carries the shared Dawn chrome regions of the landing, byte-identical', () => {
   const landing = readFileSync(join(ROOT, 'index.html'), 'utf8')
   const pages = ['news/index.html', ...readdirSync(join(ROOT, 'news')).filter(f => f !== 'index.html').map(id => `news/${id}/index.html`)]

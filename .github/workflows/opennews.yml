@@ -52,6 +52,6 @@ jobs:
           if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then echo "no change"; exit 0; fi
           git config user.name "opennews-sync"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stories news feed.xml atom.xml feed.json zh sitemap.xml index.html site.css dawn-analytics.js
+          git add stories news feed.xml atom.xml feed.json zh sitemap.xml index.html site.css buttons.css dawn-analytics.js
           git commit -m "news(sync): re-derive from the Progress Journal"
           git push
