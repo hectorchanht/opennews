@@ -1,19 +1,21 @@
 # OpenNews
 
-Dawn Studio founding project — Dawn's own outward channel: news by the Wikipedia
-method (living articles, lead + infobox, source labels, open corrections),
-carried over web, RSS, email and the installed app.
+**[繁體中文](README.md) | [English](README.en.md)**
 
-Live: https://opennews.dawnstudio.app/
+Dawn Studio 創始項目，亦是 Dawn 自家的對外渠道：以 Wikipedia 方式報道新聞
+（持續更新的條目、導言加 infobox、來源標籤、公開更正），
+經 web、RSS、電郵及已安裝的 app 傳送。
 
-Status: v1 — living article pages + RSS, Atom and JSON Feed (EN + 繁中), PWA.
+網站：https://opennews.dawnstudio.app/
 
-## How it works
-- `stories/*.json` — the article store (one file per story: lead, infobox, claims with source + label `verified` 已證實 / `reported` 報道中 / `unverified` 未能核實, dated correction log). Validated by `lib/store.mjs`.
-- `tools/sync.mjs` — subscribes to DawnStudio.app's Progress Journal (the owner of release facts) and re-derives stories; an owner edit becomes a dated correction, a dropped entry is kept and marked withdrawn, product links are live-checked. Never hand-edit derived stories.
-- `build.mjs` — generates `news/`, the landing's Latest list, `feed.xml` / `atom.xml` / `feed.json` (+ `zh/`), `sitemap.xml`; `site.css` and `dawn-analytics.js` are taken from the landing (single source).
-- `scripts/build-icons.mjs` — draws the maskable app icon; `test/icons.test.mjs` (run by `node test.mjs`) checks the app icons: one field to the edge, mark inside the crop circle.
-- `.github/workflows/opennews.yml` — tests on push; every 3 h sync → build → test → push (push to main = deploy).
-Decisions: [docs/GRILL-DECISIONS-2026-12-07.md](docs/GRILL-DECISIONS-2026-12-07.md)
+狀態：v1 — 持續更新的條目頁面，另有 RSS、Atom 及 JSON Feed（EN + 繁中）、PWA。
 
-Checks: `node test.mjs` (fails if a claim lacks a source/label, a feed and the pages disagree, or the committed site is stale) and `node check-page.mjs` (landing i18n, Roadmap real).
+## 運作方式
+- `stories/*.json` — 文章資料庫（每則報道一個檔案：導言、infobox、附來源及標籤的 claims，標籤為 `verified` 已證實 / `reported` 報道中 / `unverified` 未能核實，另有註明日期的更正紀錄）。由 `lib/store.mjs` 驗證。
+- `tools/sync.mjs` — 訂閱 DawnStudio.app 的 Progress Journal（release 事實的 owner）並重新推導各則報道；owner 如有修改，即成為註明日期的更正；被移除的條目會保留並標示為已撤回；產品連結均經上線檢查。切勿手動修改推導而成的報道。
+- `build.mjs` — 產生 `news/`、landing page 的 Latest 列表、`feed.xml` / `atom.xml` / `feed.json`（另有 `zh/`）及 `sitemap.xml`；`site.css` 及 `dawn-analytics.js` 取自 landing page（single source）。
+- `scripts/build-icons.mjs` — 繪製 maskable app icon；`test/icons.test.mjs`（由 `node test.mjs` 執行）檢查各 app icon：同一底色鋪滿至邊緣，標誌位於裁切圓形之內。
+- `.github/workflows/opennews.yml` — push 時執行測試；每 3 小時依次 sync → build → test → push（push 至 main 即 deploy）。
+決策紀錄：[docs/GRILL-DECISIONS-2026-12-07.md](docs/GRILL-DECISIONS-2026-12-07.md)
+
+檢查：`node test.mjs`（若有 claim 欠缺來源或標籤、feed 與頁面不一致，或已 commit 的網站過時，即 fail）及 `node check-page.mjs`（landing page i18n、Roadmap 屬實）。
