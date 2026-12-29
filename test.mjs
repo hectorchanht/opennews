@@ -14,6 +14,7 @@ import { sync } from './tools/sync.mjs'
 import './test/icons.test.mjs'
 import './test/pipeline.test.mjs'
 import './test/runtime.test.mjs'
+import './test/delivery.test.mjs'
 
 const ROOT = dirname(fileURLToPath(import.meta.url))
 const FIXTURE = readFileSync(join(ROOT, 'test/fixtures/changelog-mini.html'), 'utf8')

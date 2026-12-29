@@ -196,6 +196,13 @@ test('analytics: an outbound click reports the host only, never the full address
   assert.ok(!JSON.stringify(a.sent).includes('token='))
 })
 
+test('analytics: a click inside a data-cta element is counted once, by its id', () => {
+  const a = analytics()
+  const cta = { getAttribute: k => (k === 'data-cta' ? 'latest-all' : null), parentNode: null }
+  a.click({ getAttribute: () => null, parentNode: cta, closest: () => null }); a.DA.flush()
+  assert.deepEqual(a.sent.filter(e => e.event === 'cta_click').map(e => e.properties.cta_id), ['latest-all'])
+})
+
 test('analytics: opting out in one tab silences a tab already open', { todo: 'bug: flush() does not re-check the opt-out' }, () => {
   const a = analytics()
   a.ls.set('dawn-analytics-off', '1') // what the other tab's setOptOut(true) writes
