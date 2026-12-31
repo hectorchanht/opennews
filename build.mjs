@@ -63,6 +63,7 @@ function head({ title, desc, path, image }) {
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 ${feedLinks()}
+${chrome('theme')}
 <link rel="stylesheet" href="/buttons.css">
 <link rel="stylesheet" href="/site.css">
 ${chrome('style')}
@@ -255,13 +256,15 @@ export function build({ root = ROOT, out = ROOT } = {}) {
   const landing = readFileSync(join(root, 'index.html'), 'utf8')
   const files = new Map()
   CHROME = chromeFrom(landing)
+  CHROME.theme = landing.match(/<script data-dawn-theme=[^>]*>[\s\S]*?<\/script>/)?.[0]
+  if (!CHROME.theme) throw new Error('index.html lost its data-dawn-theme script')
 
   if (!LATEST_RE.test(landing)) throw new Error('index.html lacks the <!-- LATEST:START/END --> markers')
   files.set('index.html', landing.replace(LATEST_RE, latestBlock(stories)))
 
   // shared layer, single source: the landing owns the design tokens and the analytics module
-  const tokens = landing.match(/:root\{[^}]*\}/)?.[0]
-  if (!tokens) throw new Error('index.html lost its :root design tokens')
+  const tokens = landing.match(/:root\{[^}]*\}[\s\S]*?\[data-theme="light"\]\{[^}]*\}/)?.[0]
+  if (!tokens) throw new Error('index.html lost its design tokens (:root dark + [data-theme="light"])')
   files.set('site.css', readFileSync(join(root, 'lib/site.css'), 'utf8').replace('/*TOKENS*/', tokens))
   const da = landing.match(/<!-- Dawn Analytics[^\n]*\n<script>\n([\s\S]*?)<\/script>/)?.[1]
   if (!da || !da.includes('window.DA')) throw new Error('index.html lost its Dawn Analytics module')

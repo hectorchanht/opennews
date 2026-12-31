@@ -174,8 +174,10 @@ test('changelog bridge: parse, derive, re-derive with a correction, withdraw', a
 
 test('shared layer comes from the landing, not a private copy', () => {
   const landing = readFileSync(join(ROOT, 'index.html'), 'utf8')
-  const tokens = landing.match(/:root\{[^}]*\}/)[0]
-  assert.ok(readFileSync(join(ROOT, 'site.css'), 'utf8').startsWith(tokens), 'site.css tokens drifted from the landing')
+  const tokens = landing.match(/:root\{[^}]*\}[\s\S]*?\[data-theme="light"\]\{[^}]*\}/)[0]
+  assert.ok(readFileSync(join(ROOT, 'site.css'), 'utf8').startsWith(tokens), 'site.css tokens (dark + light) drifted from the landing')
+  const theme = landing.match(/<script data-dawn-theme=[^>]*>[\s\S]*?<\/script>/)[0]
+  assert.ok(readFileSync(join(ROOT, 'news/index.html'), 'utf8').includes(theme), 'the news pages lost the theme script of the landing')
   const da = readFileSync(join(ROOT, 'dawn-analytics.js'), 'utf8')
   assert.ok(landing.includes(da), 'dawn-analytics.js drifted from the landing module')
   assert.match(da, /game: 'opennews'/)
