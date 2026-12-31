@@ -1,0 +1,7 @@
+{
+  "name": "opennews",
+  "private": true,
+  "scripts": {
+    "test": "node test.mjs && node check-page.mjs"
+  }
+}
