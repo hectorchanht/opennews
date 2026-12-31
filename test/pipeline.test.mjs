@@ -14,6 +14,7 @@ import { build } from '../build.mjs'
 import { validate, loadStories, saveStory } from '../lib/store.mjs'
 import { parseEntries, deriveStory, withdraw } from '../lib/changelog.mjs'
 import { sync } from '../tools/sync.mjs'
+import { siteCopy } from './site-copy.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const FIXTURE = readFileSync(join(ROOT, 'test/fixtures/changelog-mini.html'), 'utf8')
@@ -173,10 +174,7 @@ test('loadStories rejects a file whose name is not its id, and sorts newest firs
 
 // ---- build -------------------------------------------------------------
 function siteWith(...stories) {
-  const dir = tmp()
-  for (const f of ['index.html', 'lib']) cpSync(join(ROOT, f), join(dir, f), { recursive: true })
-  mkdirSync(join(dir, 'stories'))
-  for (const s of stories) saveStory(join(dir, 'stories'), s)
+  const dir = siteCopy(tmp(), stories)
   return { dir, files: build({ root: dir, out: dir }).files }
 }
 

@@ -14,6 +14,7 @@ import { build } from '../build.mjs'
 import { loadStories, saveStory, validate, LABELS, SITE } from '../lib/store.mjs'
 import { parseEntries, deriveStory } from '../lib/changelog.mjs'
 import { esc } from '../lib/format.mjs'
+import { siteCopy } from './site-copy.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const read = f => readFileSync(join(ROOT, f), 'utf8')
@@ -194,10 +195,7 @@ test('both page kinds register the service worker, and a refusal breaks nothing'
 
 // ---- what an article and a feed show -----------------------------------
 function site(...stories) {
-  const dir = tmp()
-  for (const f of ['index.html', 'lib']) cpSync(join(ROOT, f), join(dir, f), { recursive: true })
-  mkdirSync(join(dir, 'stories'))
-  for (const s of stories) saveStory(join(dir, 'stories'), s)
+  const dir = siteCopy(tmp(), stories)
   return build({ root: dir, out: join(dir, 'out') }).files
 }
 const PAGE = 'news/2026-11-30-alpha/index.html'
