@@ -44,7 +44,7 @@ function publishBox() {
     base = tmp()
     const work = join(base, 'work')
     mkdirSync(work)
-    for (const f of ['index.html', 'lib', 'stories', 'buttons.css']) cpSync(join(ROOT, f), join(work, f), { recursive: true })
+    for (const f of ['index.html', 'lib', 'stories', 'buttons.css', 'sw.js', '_routes.json']) cpSync(join(ROOT, f), join(work, f), { recursive: true })
     build({ root: work, out: work })
     git(base, 'init', '-q', '--bare', '-b', 'main', 'origin.git')
     git(work, 'init', '-q', '-b', 'main')
@@ -161,7 +161,7 @@ test('every same-site address in pages, feeds, sitemap and manifest is a file, a
   }
   const m = JSON.parse(read('manifest.webmanifest'))
   for (const r of [m.start_url, ...m.icons.map(i => i.src)]) add('manifest.webmanifest', r)
-  add('site.js', '/sw.js')
+  add('dawn-offline.js', '/sw.js')
   assert.ok(refs.size > PAGES.length)
   for (const [p, from] of refs) {
     assert.ok(existsSync(join(ROOT, p.endsWith('/') ? p + 'index.html' : p)), `${from} points at ${p}, which does not exist`)
@@ -179,18 +179,15 @@ test('every page names itself as canonical, and the sitemap lists exactly those 
   assert.deepEqual(listed.sort(), PAGES.map(f => SITE + urlOf(f)).sort())
 })
 
-test('both page kinds register the service worker, and a refusal breaks nothing', async () => {
-  const landing = read('index.html').match(/<script>\n?((?:(?!<\/script>)[\s\S])*function setLang[\s\S]*?)<\/script>/)[1]
-  for (const [name, src] of [['site.js', read('site.js')], ['landing', landing]]) {
-    const asked = []
-    vm.runInNewContext(src, {
-      document: { documentElement: {}, querySelectorAll: () => [] }, localStorage: { getItem: () => null, setItem() {} },
-      location: { search: '' }, URLSearchParams,
-      navigator: { language: 'en', serviceWorker: { register: async u => { asked.push(u); throw new Error('refused') } } },
-    })
-    await new Promise(r => setImmediate(r)) // an unhandled rejection would fail the test run here
-    assert.deepEqual(asked, ['/sw.js'], name)
-  }
+test('every page loads the shared offline worker, and no page registers one of its own', () => {
+  for (const f of PAGES) assert.ok(read(f).includes('<script src="https://dawnstudio.app/lib/dawn-offline/v1/dawn-offline.js" defer></script>'), f)
+  for (const f of ['site.js', 'index.html']) assert.doesNotMatch(read(f), /serviceWorker/, f)
+})
+
+test('the sync job lists new pages in sw.js before it publishes', () => {
+  const yml = read('.github/workflows/opennews.yml'), at = s => { const i = yml.indexOf(s); assert.ok(i > 0, `the sync job lost: ${s}`); return i }
+  assert.ok(at('run: node build.mjs') < at('dawn-publish.mjs" sync .') && at('dawn-publish.mjs" sync .') < at('- name: Publish if the record changed'))
+  assert.match(step, /git add [^\n]* sw\.js _routes\.json/)
 })
 
 // ---- what an article and a feed show -----------------------------------

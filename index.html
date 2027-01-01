@@ -137,7 +137,6 @@ function setLang(l){document.documentElement.lang=l==="zh"?"zh-Hant":"en";
  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.getAttribute("data-lang")===l?"true":"false"));}
 document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{const l=b.getAttribute("data-lang");try{localStorage.setItem("opennews-lang",l)}catch(e){}setLang(l)}));
 (function(){let l=new URLSearchParams(location.search).get("lang");if(l!=="zh"&&l!=="en"){try{l=localStorage.getItem("opennews-lang")}catch(e){}}setLang(l==="zh"?"zh":"en")})();
-if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{});
 </script>
 <!-- Dawn Analytics (PostHog, anonymous, opt-out in footer/settings) -->
 <script>
@@ -365,5 +364,6 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch
 })();
 </script>
 
+<script src="https://dawnstudio.app/lib/dawn-offline/v1/dawn-offline.js" defer></script>
 </body>
 </html>

@@ -100,6 +100,7 @@ function feedsBlock() {
 const footer = () => `${chrome('footer')}
 <script src="/site.js" defer></script>
 <script src="/dawn-analytics.js" defer></script>
+<script src="https://dawnstudio.app/lib/dawn-offline/v1/dawn-offline.js" defer></script>
 </body>
 </html>
 `

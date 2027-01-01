@@ -10,7 +10,6 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const read = f => readFileSync(ROOT + f, 'utf8')
-const settle = () => new Promise(r => setTimeout(r, 5))
 
 // ---- publish gate ------------------------------------------------------
 // Cloudflare bundles the JSON imports; plain node needs them inlined.
@@ -47,51 +46,13 @@ test('publish gate: a refusal is the 404 page, uncached, and HEAD has no body', 
 })
 
 // ---- service worker ----------------------------------------------------
-function worker(net) {
-  const on = {}, store = new Map()
-  const key = r => (typeof r === 'string' ? 'https://opennews.test' + r : r.url)
-  const caches = {
-    open: async () => ({ put: async (r, res) => { store.set(key(r), await res.text()) } }),
-    match: async r => (store.has(key(r)) ? new Response(store.get(key(r))) : undefined),
-  }
-  const ctx = { self: { addEventListener: (t, f) => { on[t] = f }, skipWaiting() {}, clients: { claim() {} } }, location: { origin: 'https://opennews.test' }, URL, caches, fetch: r => net.fetch(r) }
+test('sw.js is the shared Dawn Offline worker and saves every article', () => {
+  let from; const ctx = { self: {}, importScripts: u => { from = u } }
   vm.runInNewContext(read('sw.js'), ctx)
-  return {
-    store,
-    async get(url, method = 'GET') {
-      let answer
-      on.fetch({ request: { url, method }, respondWith: p => { answer = p } })
-      const res = await answer
-      await settle() // the cache write is not awaited by the worker
-      return res && res.text()
-    },
-  }
-}
-
-test('service worker: network first, the saved copy only when offline', async () => {
-  const net = { fetch: async () => new Response('v1') }
-  const sw = worker(net), page = 'https://opennews.test/news/a/'
-  assert.equal(await sw.get(page), 'v1')
-  net.fetch = async () => new Response('v2')
-  assert.equal(await sw.get(page), 'v2', 'a corrected article must never be hidden by an old copy')
-  net.fetch = async () => { throw new TypeError('offline') }
-  assert.equal(await sw.get(page), 'v2')
-})
-
-test('service worker: offline on a page never opened falls back to the landing', async () => {
-  const net = { fetch: async () => new Response('landing') }
-  const sw = worker(net)
-  await sw.get('https://opennews.test/')
-  net.fetch = async () => { throw new TypeError('offline') }
-  assert.equal(await sw.get('https://opennews.test/news/never/'), 'landing')
-})
-
-test('service worker: error pages are not saved; POST and other hosts are not touched', async () => {
-  const sw = worker({ fetch: async () => new Response('oops', { status: 500 }) })
-  assert.equal(await sw.get('https://opennews.test/x'), 'oops')
-  assert.equal(sw.store.size, 0)
-  assert.equal(await sw.get('https://opennews.test/x', 'POST'), undefined)
-  assert.equal(await sw.get('https://elsewhere.test/x'), undefined)
+  assert.equal(from, 'https://dawnstudio.app/lib/dawn-offline/v1/dawn-offline-sw.js')
+  const pages = execFileSync('git', ['ls-files', 'news/*.html'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
+  assert.ok(pages.length > 20)
+  for (const f of ['index.html', ...pages]) assert.ok(ctx.self.DAWN_OFFLINE.includes('/' + f.replace(/index\.html$/, '')), f)
 })
 
 // ---- language switch ---------------------------------------------------

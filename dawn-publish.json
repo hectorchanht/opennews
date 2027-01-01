@@ -4,5 +4,6 @@
   "private": [
     "lib/"
   ],
-  "public": {}
+  "public": {},
+  "offline": true
 }

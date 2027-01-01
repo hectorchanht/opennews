@@ -43,6 +43,12 @@ jobs:
       - run: node tools/sync.mjs
       - run: node scripts/dawn-chrome.mjs sync
       - run: node build.mjs
+      # sw.js lists every page the service worker saves. A push by this job starts no other workflow, so the check runs here.
+      - name: Save the new pages on the device too
+        run: |
+          curl -fsSL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/dawn-publish.mjs" https://raw.githubusercontent.com/hectorchanht/dawn-studio/main/lib/dawn-publish/v1/dawn-publish.mjs
+          node "$RUNNER_TEMP/dawn-publish.mjs" sync .
+          node "$RUNNER_TEMP/dawn-publish.mjs" check .
       - run: node test.mjs
       - run: node check-page.mjs
       - name: Dawn Chrome check (shared header/footer, fetched from dawnstudio.app)
@@ -52,6 +58,6 @@ jobs:
           if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then echo "no change"; exit 0; fi
           git config user.name "opennews-sync"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stories news feed.xml atom.xml feed.json zh sitemap.xml index.html site.css buttons.css dawn-analytics.js
+          git add stories news feed.xml atom.xml feed.json zh sitemap.xml index.html site.css buttons.css dawn-analytics.js sw.js _routes.json
           git commit -m "news(sync): re-derive from the Progress Journal"
           git push

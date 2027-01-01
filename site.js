@@ -1,4 +1,4 @@
-// OpenNews article pages: language switch (EN / 繁中) + offline-capable PWA.
+// OpenNews article pages: language switch (EN / 繁中). Offline: dawn-offline.js.
 (function () {
   function get() { try { return localStorage.getItem('opennews-lang') } catch (e) { return null } }
   function put(l) { try { localStorage.setItem('opennews-lang', l) } catch (e) {} }
@@ -11,5 +11,4 @@
   document.querySelectorAll('[data-lang]').forEach(function (b) {
     b.addEventListener('click', function () { var l = b.getAttribute('data-lang'); put(l); set(l) })
   })
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(function () {})
 })()

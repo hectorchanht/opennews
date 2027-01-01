@@ -1,13 +1,72 @@
-// OpenNews service worker: network first (the record is living — never serve a
-// stale copy while the network answers), cached copy only when offline.
-const CACHE = 'opennews-v1'
-self.addEventListener('install', e => { self.skipWaiting() })
-self.addEventListener('activate', e => { e.waitUntil(self.clients.claim()) })
-self.addEventListener('fetch', e => {
-  const req = e.request
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return
-  e.respondWith(fetch(req).then(res => {
-    if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)) }
-    return res
-  }).catch(() => caches.match(req).then(r => r || caches.match('/'))))
-})
+// Dawn Offline: what this site saves on the device. Written by `dawn-publish.mjs sync`; do not edit.
+self.DAWN_OFFLINE = [
+  "/atom.xml",
+  "/buttons.css",
+  "/dawn-analytics.js",
+  "/favicon.svg",
+  "/feed.json",
+  "/feed.xml",
+  "/icon-192.png",
+  "/icon-512-maskable.png",
+  "/",
+  "/manifest.webmanifest",
+  "/news/2026-10-20-clipbin-mail/",
+  "/news/2026-10-23-academy-faq/",
+  "/news/2026-10-23-zhconvert-npm/",
+  "/news/2026-10-24-supporters-wall/",
+  "/news/2026-10-25-auto-publish/",
+  "/news/2026-10-29-privacy-404/",
+  "/news/2026-11-03-queue-search/",
+  "/news/2026-11-05-disclosure-hub/",
+  "/news/2026-11-07-subdomains/",
+  "/news/2026-11-16-changelog-examples/",
+  "/news/2026-11-29-nighthunt-born/",
+  "/news/2026-11-30-analytics-pilots/",
+  "/news/2026-11-30-auto-deploy/",
+  "/news/2026-11-30-backfill-day/",
+  "/news/2026-11-30-fleet-logos/",
+  "/news/2026-11-30-four-doors/",
+  "/news/2026-11-30-nighthunt-waves/",
+  "/news/2026-11-30-progress-journal/",
+  "/news/2026-11-30-quality-gate-1/",
+  "/news/2026-11-30-starter-pack/",
+  "/news/2026-11-30-ten-games-live/",
+  "/news/2026-11-30-treasures-published/",
+  "/news/2026-12-01-thorn-founded/",
+  "/news/2026-12-03-pricing-page/",
+  "/news/2026-12-23-real-logos-sweep/",
+  "/news/",
+  "/site.css",
+  "/site.js",
+  "/stories/2026-10-20-clipbin-mail.json",
+  "/stories/2026-10-23-academy-faq.json",
+  "/stories/2026-10-23-zhconvert-npm.json",
+  "/stories/2026-10-24-supporters-wall.json",
+  "/stories/2026-10-25-auto-publish.json",
+  "/stories/2026-10-29-privacy-404.json",
+  "/stories/2026-11-03-queue-search.json",
+  "/stories/2026-11-05-disclosure-hub.json",
+  "/stories/2026-11-07-subdomains.json",
+  "/stories/2026-11-16-changelog-examples.json",
+  "/stories/2026-11-29-nighthunt-born.json",
+  "/stories/2026-11-30-analytics-pilots.json",
+  "/stories/2026-11-30-auto-deploy.json",
+  "/stories/2026-11-30-backfill-day.json",
+  "/stories/2026-11-30-fleet-logos.json",
+  "/stories/2026-11-30-four-doors.json",
+  "/stories/2026-11-30-nighthunt-waves.json",
+  "/stories/2026-11-30-progress-journal.json",
+  "/stories/2026-11-30-quality-gate-1.json",
+  "/stories/2026-11-30-starter-pack.json",
+  "/stories/2026-11-30-ten-games-live.json",
+  "/stories/2026-11-30-treasures-published.json",
+  "/stories/2026-12-01-thorn-founded.json",
+  "/stories/2026-12-03-pricing-page.json",
+  "/stories/2026-12-23-real-logos-sweep.json",
+  "/zh/atom.xml",
+  "/zh/feed.json",
+  "/zh/feed.xml",
+  "https://dawnstudio.app/lib/dawn-lang/v1/dawn-lang.js",
+  "https://dawnstudio.app/lib/dawn-offline/v1/dawn-offline.js"
+];
+importScripts('https://dawnstudio.app/lib/dawn-offline/v1/dawn-offline-sw.js');
