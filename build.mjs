@@ -67,6 +67,7 @@ ${chrome('theme')}
 <link rel="stylesheet" href="/buttons.css">
 <link rel="stylesheet" href="/site.css">
 ${chrome('style')}
+<script src="https://dawnstudio.app/lib/dawn-lang/v1/dawn-lang.js" data-langs="en,zh" data-key="opennews-lang"></script>
 </head>`
 }
 
