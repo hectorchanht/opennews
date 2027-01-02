@@ -4,7 +4,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { inflateSync } from 'node:zlib'
-import { ICONS, draw } from '../scripts/build-icons.mjs'
+import { ICONS, draw, svg } from '../scripts/build-icons.mjs'
 
 const read = f => readFileSync(new URL('../' + f, import.meta.url))
 const icons = JSON.parse(read('manifest.webmanifest')).icons
@@ -53,4 +53,10 @@ test('the maskable icon has its own file, one field to the edge, mark inside the
     const gen = ICONS.find(s => s.file === file)
     assert.ok(gen && draw(gen).equals(rgb), `${file} differs from the generator: run node scripts/build-icons.mjs`)
   }
+})
+
+test('favicon.svg and icon-192.png are the same drawing as the maskable icon', () => {
+  assert.equal(read('favicon.svg').toString(), svg(), 'favicon.svg differs from the generator: run node scripts/build-icons.mjs')
+  const own = ICONS.find(i => i.file === 'icon-192.png')
+  assert.ok(draw(own).equals(decode(read('icon-192.png'), 'icon-192.png').rgb), 'icon-192.png differs from the generator')
 })
