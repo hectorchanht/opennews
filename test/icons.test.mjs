@@ -2,9 +2,13 @@
 // the mark. Measured on the pixels of the committed files. Run by node test.mjs, or alone: node --test test/icons.test.mjs
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readFileSync, cpSync } from 'node:fs'
+import { join } from 'node:path'
+import { spawnSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
 import { inflateSync } from 'node:zlib'
 import { ICONS, draw, svg } from '../scripts/build-icons.mjs'
+import { tmp } from './tmp.mjs'
 
 const read = f => readFileSync(new URL('../' + f, import.meta.url))
 const icons = JSON.parse(read('manifest.webmanifest')).icons
@@ -59,4 +63,28 @@ test('favicon.svg and icon-192.png are the same drawing as the maskable icon', (
   assert.equal(read('favicon.svg').toString(), svg(), 'favicon.svg differs from the generator: run node scripts/build-icons.mjs')
   const own = ICONS.find(i => i.file === 'icon-192.png')
   assert.ok(draw(own).equals(decode(read('icon-192.png'), 'icon-192.png').rgb), 'icon-192.png differs from the generator')
+})
+
+// python3 reads the PNGs: a second opinion on chunk order and checksums, which a browser refuses when wrong.
+const pngCheck = `import sys, zlib
+for f in sys.argv[1:]:
+  b = open(f, 'rb').read(); assert b[:8] == bytes.fromhex('89504e470d0a1a0a'), f
+  o, seen = 8, []
+  while o < len(b):
+    n = int.from_bytes(b[o:o+4], 'big'); body = b[o+4:o+8+n]; seen.append(body[:4].decode())
+    assert zlib.crc32(body) == int.from_bytes(b[o+8+n:o+12+n], 'big'), f + ': bad checksum in ' + seen[-1]
+    o += n + 12
+  assert seen == ['IHDR', 'IDAT', 'IEND'], (f, seen)`
+test('icon writer CLI: writes every icon, as valid PNG files with the committed pixels', () => {
+  const dir = tmp()
+  cpSync(fileURLToPath(new URL('../scripts/build-icons.mjs', import.meta.url)), join(dir, 'scripts/build-icons.mjs'))
+  const r = spawnSync(process.execPath, [join(dir, 'scripts/build-icons.mjs')], { encoding: 'utf8' })
+  assert.equal(r.status, 0, r.stderr)
+  assert.equal(readFileSync(join(dir, 'favicon.svg'), 'utf8'), read('favicon.svg').toString())
+  const files = ICONS.map(i => i.file)
+  for (const f of files) assert.ok(decode(readFileSync(join(dir, f)), f).rgb.equals(decode(read(f), f).rgb), f)
+  for (const at of [dir, fileURLToPath(new URL('..', import.meta.url))]) {
+    const p = spawnSync('python3', ['-c', pngCheck, ...files.map(f => join(at, f))], { encoding: 'utf8' })
+    assert.equal(p.status, 0, p.stderr)
+  }
 })

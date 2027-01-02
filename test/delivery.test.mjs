@@ -2,12 +2,11 @@
 // of the committed site. Run by node test.mjs, or alone: node --test test/delivery.test.mjs.
 // Everything that writes runs in a temp copy; the "origin" it pushes to is a bare repo in that copy.
 // `todo` = known product bug, reported on every run without failing it. When it is fixed, drop the todo.
-import { test, after } from 'node:test'
+import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import vm from 'node:vm'
-import { readFileSync, writeFileSync, appendFileSync, mkdtempSync, mkdirSync, cpSync, rmSync, readdirSync, realpathSync, existsSync } from 'node:fs'
+import { readFileSync, writeFileSync, appendFileSync, mkdirSync, cpSync, rmSync, readdirSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { tmpdir } from 'node:os'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { build } from '../build.mjs'
@@ -15,15 +14,13 @@ import { loadStories, saveStory, validate, LABELS, SITE } from '../lib/store.mjs
 import { parseEntries, deriveStory } from '../lib/changelog.mjs'
 import { esc } from '../lib/format.mjs'
 import { siteCopy } from './site-copy.mjs'
+import { tmp } from './tmp.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const read = f => readFileSync(join(ROOT, f), 'utf8')
 const [ALPHA] = parseEntries(read('test/fixtures/changelog-mini.html'))
 const OK = { today: '2026-12-01', check: { ok: true, at: '2026-12-01' } }
 const story = () => deriveStory(ALPHA, undefined, OK)
-const dirs = []
-const tmp = () => { const d = realpathSync(mkdtempSync(join(tmpdir(), 'opennews-'))); dirs.push(d); return d }
-after(() => dirs.forEach(d => rmSync(d, { recursive: true, force: true })))
 
 // Own git config only: no user hooks, signing or GIT_DIR from the caller.
 const ENV = { ...Object.fromEntries(Object.entries(process.env).filter(([k]) => !k.startsWith('GIT_'))), GIT_CONFIG_GLOBAL: '/dev/null', GIT_CONFIG_NOSYSTEM: '1' }
@@ -182,6 +179,17 @@ test('every page names itself as canonical, and the sitemap lists exactly those 
 test('every page loads the shared offline worker, and no page registers one of its own', () => {
   for (const f of PAGES) assert.ok(read(f).includes('<script src="https://dawnstudio.app/lib/dawn-offline/v1/dawn-offline.js" defer></script>'), f)
   for (const f of ['site.js', 'index.html']) assert.doesNotMatch(read(f), /serviceWorker/, f)
+})
+
+test('every page loads the shared language carrier before its own switch, with the key that switch reads', () => {
+  for (const f of [...PAGES, '404.html']) {
+    const html = read(f), tag = html.match(/<script src="https:\/\/dawnstudio\.app\/lib\/dawn-lang\/v1\/dawn-lang\.js"([^>]*)><\/script>/)
+    assert.ok(tag, f)
+    assert.match(tag[1], /data-langs="en,zh" data-key="opennews-lang"/, f)
+    assert.doesNotMatch(tag[1], /defer|async/, `${f}: it must run first`)
+    assert.ok(tag.index < html.indexOf('</head>'), f)
+  }
+  for (const f of ['site.js', 'index.html']) assert.match(read(f), /localStorage\.getItem\(["']opennews-lang["']\)/, f)
 })
 
 test('the sync job lists new pages in sw.js before it publishes', () => {

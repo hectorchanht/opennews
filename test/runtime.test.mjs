@@ -57,7 +57,7 @@ test('sw.js is the shared Dawn Offline worker and saves every article', () => {
 
 // ---- language switch ---------------------------------------------------
 const landingLang = read('index.html').match(/<script>\n?((?:(?!<\/script>)[\s\S])*function setLang[\s\S]*?)<\/script>/)[1]
-function langPage(src, { search = '', saved, language = 'en-US', blocked = false } = {}) {
+function langPage(src, { search = '', saved, language = 'en-US', blocked = false, texts = [] } = {}) {
   const store = new Map(saved ? [['opennews-lang', saved]] : [])
   const storage = {
     getItem: k => { if (blocked) throw new Error('SecurityError'); return store.get(k) ?? null },
@@ -66,7 +66,7 @@ function langPage(src, { search = '', saved, language = 'en-US', blocked = false
   const buttons = ['en', 'zh'].map(l => ({
     attrs: { 'data-lang': l }, getAttribute(k) { return this.attrs[k] }, setAttribute(k, v) { this.attrs[k] = String(v) }, addEventListener(_, f) { this.click = f },
   }))
-  const document = { documentElement: { lang: 'en' }, querySelectorAll: q => (q === '[data-lang]' ? buttons : []) }
+  const document = { documentElement: { lang: 'en' }, querySelectorAll: q => (q === '[data-lang]' ? buttons : q === '[data-i18n]' ? texts : []) }
   vm.runInNewContext(src, { document, localStorage: storage, location: { search }, navigator: { language }, URLSearchParams })
   return { store, document, click: l => buttons.find(b => b.attrs['data-lang'] === l).click(), pressed: () => buttons.filter(b => b.attrs['aria-pressed'] === 'true').map(b => b.attrs['data-lang']) }
 }
@@ -95,8 +95,51 @@ test('a first visit from a Chinese browser gets one language on both page kinds'
   assert.equal(lang(landingLang), lang(read('site.js')))
 })
 
+test('language on landing: every marked text is filled in the chosen language, and back', () => {
+  const keys = [...read('index.html').matchAll(/data-i18n="([^"]+)"/g)].map(m => m[1])
+  const i18n = JSON.parse(landingLang.match(/const I18N=(\{.*\});/)[1])
+  const els = keys.map(k => ({ getAttribute: () => k, textContent: '' }))
+  const p = langPage(landingLang, { texts: els })
+  assert.ok(keys.length > 10)
+  for (const l of ['zh', 'en']) { p.click(l); assert.deepEqual(els.map(e => e.textContent), keys.map(k => i18n[k][l])) }
+})
+
+// ---- light / dark theme ------------------------------------------------
+const themeSrc = read('index.html').match(/<script data-dawn-theme=[^>]*>([\s\S]*?)<\/script>/)[1]
+function themePage({ saved, blocked = false } = {}) {
+  const store = new Map(saved ? [['dawn-theme', saved]] : []), no = () => { throw new Error('SecurityError') }
+  const el = () => ({ attrs: {}, style: {}, getAttribute(k) { return this.attrs[k] ?? null }, setAttribute(k, v) { this.attrs[k] = v } })
+  const root = el(), bar = el(); let click
+  const document = { documentElement: root, querySelector: q => (q.includes('theme-color') ? bar : null), addEventListener: (_, f) => { click = f } }
+  const localStorage = { getItem: k => (blocked ? no() : store.get(k) ?? null), setItem: (k, v) => (blocked ? no() : store.set(k, v)) }
+  vm.runInNewContext(themeSrc, { document, localStorage, window: { localStorage } })
+  return { store, root, bar, theme: () => root.attrs['data-theme'], press: (on = true) => click({ target: { closest: q => (on && q === '[data-theme-toggle]' ? {} : null) } }) }
+}
+
+test('theme: dark by default, the saved choice is set before the page paints, junk is ignored', () => {
+  for (const [saved, want] of [[undefined, 'dark'], ['light', 'light'], ['dark', 'dark'], ['neon', 'dark']]) {
+    const p = themePage({ saved })
+    assert.equal(p.theme(), want); assert.equal(p.root.style.colorScheme, want)
+  }
+  assert.ok(read('index.html').indexOf('<script data-dawn-theme') < read('index.html').indexOf('</head>'))
+})
+
+test('theme: the switch flips the page and the browser bar, and remembers; other clicks do nothing', () => {
+  const p = themePage(), tokens = read('site.css'), bg = re => tokens.match(re)[1]
+  p.press(false); assert.equal(p.theme(), 'dark')
+  p.press(); assert.equal(p.theme(), 'light'); assert.equal(p.store.get('dawn-theme'), 'light')
+  assert.equal(p.bar.attrs.content, bg(/\[data-theme="light"\]\{[^}]*--bg:([^;}]+)/), 'the browser bar has another colour than the page')
+  p.press(); assert.equal(p.theme(), 'dark'); assert.equal(p.store.get('dawn-theme'), 'dark')
+  assert.equal(p.bar.attrs.content, bg(/:root\{[^}]*--bg:([^;}]+)/))
+})
+
+test('theme: blocked storage does not break the switch', () => {
+  const p = themePage({ blocked: true })
+  p.press(); assert.equal(p.theme(), 'light'); p.press(); assert.equal(p.theme(), 'dark')
+})
+
 // ---- analytics ---------------------------------------------------------
-function analytics({ store = {}, dnt = null, beacon = true } = {}) {
+function analytics({ store = {}, dnt = null, beacon = true, blocked = false } = {}) {
   const ls = new Map(Object.entries(store)), sent = [], win = {}, doc = {}
   const record = body => { const b = JSON.parse(body); for (const e of b.batch) sent.push(e) }
   const ctx = {
@@ -109,9 +152,10 @@ function analytics({ store = {}, dnt = null, beacon = true } = {}) {
     document: { documentElement: { lang: 'en' }, addEventListener: (t, f) => { doc[t] = f } },
     addEventListener: (t, f) => { win[t] = f }, innerWidth: 390, URL, setInterval: () => 1, clearInterval() {},
   }
+  if (blocked) Object.defineProperty(ctx, 'localStorage', { get() { throw new Error('SecurityError') } })
   ctx.window = ctx
   vm.runInNewContext(read('dawn-analytics.js'), ctx)
-  return { ls, sent, DA: ctx.DA, names: () => sent.map(e => e.event), leave: () => win.pagehide?.(), click: target => doc.click({ target }) }
+  return { ls, sent, DA: ctx.DA, names: () => sent.map(e => e.event), leave: () => win.pagehide?.(), hide: () => { ctx.document.visibilityState = 'hidden'; doc.visibilitychange() }, click: target => doc.click({ target }) }
 }
 
 test('analytics: opted out or Do Not Track sends nothing and stores no id', () => {
@@ -162,6 +206,27 @@ test('analytics: a click inside a data-cta element is counted once, by its id', 
   const cta = { getAttribute: k => (k === 'data-cta' ? 'latest-all' : null), parentNode: null }
   a.click({ getAttribute: () => null, parentNode: cta, closest: () => null }); a.DA.flush()
   assert.deepEqual(a.sent.filter(e => e.event === 'cta_click').map(e => e.properties.cta_id), ['latest-all'])
+})
+
+test('analytics: a full queue and a hidden tab both send, without waiting for the timer', () => {
+  const a = analytics()
+  for (let i = 0; i < 7; i++) a.DA.track('x')
+  assert.equal(a.sent.length, 0)
+  a.DA.track('x'); assert.equal(a.sent.length, 10)
+  a.DA.track('y'); a.hide(); assert.equal(a.names().at(-1), 'y')
+})
+
+test('analytics: a returning reader is counted as one, with the days since the last visit', () => {
+  const a = analytics({ store: { 'dawn-anon-id': 'same', 'dawn-last-visit': String(Date.now() - 3 * 86400000 - 1000) } })
+  a.DA.flush()
+  assert.deepEqual(a.names(), ['session_start', 'return_visit', 'pageview'])
+  assert.equal(a.sent[1].properties.days_since_last, 3); assert.equal(a.sent[1].distinct_id, 'same')
+})
+
+test('analytics: blocked storage does not throw on the page', () => {
+  const a = analytics({ blocked: true })
+  a.DA.flush(); a.DA.setOptOut(true); a.DA.track('x'); a.DA.flush()
+  assert.deepEqual(a.names(), ['session_start', 'pageview', 'analytics_optout'])
 })
 
 test('analytics: opting out in one tab silences a tab already open', { todo: 'bug: flush() does not re-check the opt-out' }, () => {

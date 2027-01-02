@@ -3,11 +3,10 @@
 // and the repo's own stories/ is never written.
 // `todo` tests are known product bugs: they are reported on every run without failing it. When the bug is
 // fixed, drop the todo.
-import { test, after } from 'node:test'
+import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync, writeFileSync, mkdtempSync, mkdirSync, cpSync, rmSync, readdirSync, realpathSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, cpSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
-import { tmpdir } from 'node:os'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { build } from '../build.mjs'
@@ -15,14 +14,11 @@ import { validate, loadStories, saveStory } from '../lib/store.mjs'
 import { parseEntries, deriveStory, withdraw } from '../lib/changelog.mjs'
 import { sync } from '../tools/sync.mjs'
 import { siteCopy } from './site-copy.mjs'
+import { tmp } from './tmp.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const FIXTURE = readFileSync(join(ROOT, 'test/fixtures/changelog-mini.html'), 'utf8')
 const [ALPHA] = parseEntries(FIXTURE)
-const dirs = []
-// realpath: the CLIs compare import.meta.url with argv[1], and macOS tmpdir is a symlink
-const tmp = () => { const d = realpathSync(mkdtempSync(join(tmpdir(), 'opennews-'))); dirs.push(d); return d }
-after(() => dirs.forEach(d => rmSync(d, { recursive: true, force: true })))
 
 const story = () => deriveStory(ALPHA, undefined, { today: '2026-12-01', check: { ok: true, at: '2026-12-01' } })
 
@@ -91,6 +87,32 @@ test('sync CLI: --file --no-check uses no network and labels links as not yet ch
   for (const s of box.stories()) assert.equal(s.claims[1].label, 'reported')
 })
 
+test('sync CLI: an entry with an address that is not https exits 1 and is never stored', () => {
+  for (const bad of ['http://beta.example.test/', 'beta']) {
+    const box = cliBox(`return [200, 'hi']`)
+    const html = FIXTURE.replace(/"url": "https:\/\/beta[^"]*"/, `"url": "${bad}"`)
+    assert.notEqual(html, FIXTURE)
+    writeFileSync(join(box.dir, 'journal.html'), html)
+    const r = box.run('tools/sync.mjs', '--file', join(box.dir, 'journal.html'))
+    assert.equal(r.status, 1, bad); assert.match(r.stderr, /sync FAIL/)
+    assert.ok(!box.stories().some(s => s.id.endsWith('-beta')), bad)
+  }
+})
+
+// No limit on mass change yet: what the limit is, is a product decision. These say only that the worst case must stop.
+test('sync CLI: losing the network after the journal is read does not label every product page dead', { todo: 'gap: tools/sync.mjs cannot tell its own outage from a dead page' }, () => {
+  const box = cliBox(`throw new Error('offline')`)
+  for (const e of parseEntries(FIXTURE)) saveStory(join(box.dir, 'stories'), deriveStory(e, undefined, { today: '2026-12-01', check: { ok: true, at: '2026-12-01' } }))
+  box.run('tools/sync.mjs', '--file', join(box.dir, 'journal.html'))
+  assert.deepEqual(box.stories().map(s => s.claims[1].label), ['verified', 'verified'])
+})
+test('sync CLI: a journal cut down to two entries does not withdraw everything else', { todo: 'gap: tools/sync.mjs has no limit on withdrawals in one run' }, () => {
+  const box = cliBox(`return [200, 'hi']`)
+  for (let i = 10; i < 30; i++) saveStory(join(box.dir, 'stories'), { ...story(), id: `2026-11-${i}-s`, published: `2026-11-${i}` })
+  box.run('tools/sync.mjs', '--file', join(box.dir, 'journal.html'))
+  assert.equal(box.stories().filter(s => s.status === 'withdrawn').length, 0)
+})
+
 // ---- sync / derive edges -----------------------------------------------
 test('sync refuses two journal entries with one id', async () => {
   const twice = FIXTURE.replace('"d": "2026-11-29"', '"d": "2026-11-30"').replace('"slug": "beta"', '"slug": "alpha"')
@@ -128,6 +150,15 @@ test('a moved product link is not logged as an outage that never happened', { to
 test('--no-check does not keep a link claim about the old address', { todo: 'bug: lib/changelog.mjs deriveStory' }, () => {
   const s = deriveStory(MOVED, story(), { today: '2026-12-02', check: null })
   assert.equal(s.claims[1].source.url, s.infobox.link.en, 'the claim vouches for a page the article no longer links')
+})
+
+test('correcting the date of an entry does not withdraw the article and publish a second one', { todo: 'bug: the date is part of storyId (lib/changelog.mjs)' }, async () => {
+  const dir = tmp(), check = async () => ({ ok: true, at: '2026-12-01' })
+  await sync({ storiesDir: dir, html: FIXTURE, today: '2026-12-01', check })
+  const html = FIXTURE.replace('"d": "2026-11-30"', '"d": "2026-11-28"')
+  assert.notEqual(html, FIXTURE)
+  await sync({ storiesDir: dir, html, today: '2026-12-02', check })
+  assert.deepEqual(loadStories(dir).filter(s => s.status === 'withdrawn').map(s => s.id), [], 'its log says the entry left the journal, yet it is still there')
 })
 
 // ---- store gate --------------------------------------------------------
@@ -172,6 +203,11 @@ test('loadStories rejects a file whose name is not its id, and sorts newest firs
   assert.throws(() => loadStories(dir), /file name must equal id/)
 })
 
+test('a date that does not exist is refused', { todo: 'bug: lib/store.mjs checks the shape of a date only' }, () => {
+  const s = deriveStory({ ...ALPHA, d: '2026-13-05' }, undefined, { today: '2026-12-01', check: null })
+  assert.ok(validate(s).length, `published as "${s.lead.en}"`)
+})
+
 // ---- build -------------------------------------------------------------
 function siteWith(...stories) {
   const dir = siteCopy(tmp(), stories)
@@ -206,6 +242,19 @@ test('the landing lists the five newest stories', () => {
   const { files } = siteWith(...days.map(d => ({ ...story(), id: `2026-11-${d}-s`, published: `2026-11-${d}` })))
   const ids = [...files.get('index.html').matchAll(/href="\/news\/([^/"]+)\/"/g)].map(m => m[1])
   assert.deepEqual(ids, ['26', '25', '24', '23', '22'].map(d => `2026-11-${d}-s`))
+})
+
+test('a correction moves the dates feed readers and search engines look at', () => {
+  const fixed = deriveStory({ ...ALPHA, xEn: 'Corrected.' }, story(), { today: '2026-12-09', check: { ok: true, at: '2026-12-09' } })
+  const { files } = siteWith({ ...story(), id: '2026-11-29-other', published: '2026-11-29' }, fixed)
+  for (const f of ['atom.xml', 'zh/atom.xml']) assert.match(files.get(f).split('<entry>')[0], /<updated>2026-12-09T00:00:00Z<\/updated>/, `${f}: a reader that compares the feed date sees no news`)
+  assert.match(files.get('sitemap.xml'), /2026-11-30-alpha\/<\/loc><lastmod>2026-12-09</)
+})
+
+test('every feed says that a withdrawn story is withdrawn', { todo: 'bug: build.mjs rss() and atom() never read status' }, () => {
+  const { files } = siteWith(withdraw(story(), '2026-12-02'))
+  assert.equal(JSON.parse(files.get('feed.json')).items[0]._opennews.status, 'withdrawn')
+  for (const f of ['feed.xml', 'atom.xml']) assert.match(files.get(f), /withdrawn/i, `${f} still presents it as live news`)
 })
 
 test('a "$" in a headline survives on the landing', { todo: 'bug: build.mjs passes text as a String.replace pattern' }, () => {
